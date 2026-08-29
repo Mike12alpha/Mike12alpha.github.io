@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mubashir Hussain / Engineer, Operator, Builder</title>
+<meta name="description" content="General Manager, product and program leader, and software engineer. NUST-trained, ex-Pakistan Army Captain. I run businesses and build the systems: ERPs, microservices platforms, multi-agent AI, mobile apps.">
+<meta name="author" content="Mubashir Hussain">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mubashir Hussain / Engineer, Operator, Builder">
+<meta property="og:description" content="I run the business and I write the code. NUST software engineer, ex-Army Captain, GM at Glosix Systems. 18+ systems shipped.">
+<meta property="og:url" content="https://mike12alpha.github.io">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08090C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2308090C'/%3E%3Ctext y='69' x='50' text-anchor='middle' font-family='monospace' font-size='54' font-weight='bold' fill='%236C8CFF'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#08090C; --surface:#0F1116; --surface-2:#151821; --border:#1E2129; --border-2:#2E3442;
+  --text:#EDEEF0; --muted:#8E95A1; --dim:#666D79;
+  --accent:#6C8CFF; --accent-2:#5EE9C0; --accent-soft:rgba(108,140,255,.12);
+  --max:1080px;
+  --font-d:"Space Grotesk",system-ui,sans-serif;
+  --font-b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-m:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--font-b);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* layered background */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(58rem 38rem at 12% -6%, rgba(108,140,255,.13), transparent 62%),
+    radial-gradient(46rem 32rem at 92% 3%, rgba(94,233,192,.06), transparent 60%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,.055) 1px, transparent 0);
+  background-size:34px 34px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%, #000 10%, transparent 72%);
+  mask-image:radial-gradient(ellipse 90% 60% at 50% 0%, #000 10%, transparent 72%);
+}
+.grain{
+  position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.028;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:70;background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 0 12px rgba(108,140,255,.6)}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px;position:relative;z-index:2}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--font-d);line-height:1.15;letter-spacing:-.02em;font-weight:600}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mono{font-family:var(--font-m)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(8,9,12,.72);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-bottom-color:var(--border)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:var(--font-m);font-weight:700;font-size:.95rem;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-family:var(--font-m);font-size:.79rem;color:var(--muted);font-weight:400;transition:color .2s;position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--accent)}
+.kbtn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--surface);
+  padding:6px 11px 6px 13px;border-radius:8px;font-family:var(--font-m);font-size:.75rem;color:var(--muted);
+  cursor:pointer;transition:border-color .2s,color .2s;
+}
+.kbtn:hover{border-color:var(--accent);color:var(--text)}
+.kbtn kbd{font-family:var(--font-m);font-size:.68rem;background:rgba(255,255,255,.06);border:1px solid var(--border-2);border-radius:4px;padding:1px 5px;color:var(--muted)}
+.nav-links a.active::after{content:""}
+@media(max-width:900px){.nav-links a{display:none}}
+
+/* hero */
+header{padding:98px 0 88px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;font-family:var(--font-m);font-size:.75rem;
+  color:var(--muted);letter-spacing:.02em;margin-bottom:26px;
+  border:1px solid var(--border);background:var(--surface);border-radius:99px;padding:6px 14px;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:#3FCF8E;box-shadow:0 0 0 3px rgba(63,207,142,.16);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+h1{font-size:clamp(2.7rem,7.4vw,4.6rem);font-weight:700;margin-bottom:16px}
+.rotator{font-family:var(--font-m);font-size:clamp(.95rem,2.3vw,1.32rem);font-weight:500;color:var(--muted);margin-bottom:26px;height:1.7em;display:flex;align-items:center;gap:10px}
+.rotator .pre{color:var(--dim)}
+.rotator .word{color:var(--accent)}
+.rotator .caret{width:9px;height:1.05em;background:var(--accent);display:inline-block;animation:blink 1.05s steps(2,start) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{font-size:clamp(1.08rem,2.1vw,1.32rem);color:var(--text);max-width:46ch;line-height:1.6;margin-bottom:15px}
+.lede em{font-style:normal;color:var(--accent)}
+.sub{font-size:1rem;color:var(--muted);max-width:58ch;margin-bottom:36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:9px;font-size:.9rem;font-weight:500;transition:transform .18s,background .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--accent);color:#070910;font-weight:600}
+.btn-p:hover{background:#8AA3FF;box-shadow:0 8px 26px rgba(108,140,255,.3)}
+.btn-s{border:1px solid var(--border);color:var(--text);background:var(--surface)}
+.btn-s:hover{border-color:var(--accent);background:var(--accent-soft)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(146px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:13px;overflow:hidden;margin-top:60px}
+.stat{background:var(--bg);padding:22px 20px;position:relative;transition:background .25s}
+.stat:hover{background:var(--surface)}
+.stat b{display:block;font-family:var(--font-m);font-size:1.75rem;font-weight:700;color:var(--accent);letter-spacing:-.03em}
+.stat span{font-size:.775rem;color:var(--muted);line-height:1.4;display:block;margin-top:5px}
+
+/* sections */
+section{padding:84px 0;position:relative;z-index:2}
+.sec-head{margin-bottom:42px}
+.sec-num{font-family:var(--font-m);font-size:.75rem;color:var(--accent);letter-spacing:.05em;font-weight:500;display:block;margin-bottom:12px}
+.sec-num i{color:var(--dim);font-style:normal}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem)}
+.sec-head p{color:var(--muted);margin-top:13px;max-width:60ch}
+
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.role{background:var(--surface);border:1px solid var(--border);border-radius:13px;padding:26px;transition:border-color .25s,transform .25s,background .25s}
+.role:hover{border-color:var(--border-2);transform:translateY(-3px);background:var(--surface-2)}
+.role .tag{font-family:var(--font-m);font-size:.7rem;letter-spacing:.02em;color:var(--accent);font-weight:500}
+.role h3{font-size:1.14rem;margin:11px 0 4px}
+.role .org{font-size:.86rem;color:var(--muted);margin-bottom:13px}
+.role p{font-size:.89rem;color:var(--dim);line-height:1.6}
+
+/* two tracks */
+.tracks{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch}
+.track{background:var(--surface);border:1px solid var(--border);padding:32px}
+.track:first-child{border-radius:14px 0 0 14px;border-right:none}
+.track:last-child{border-radius:0 14px 14px 0;border-left:none}
+.track .th{display:flex;align-items:center;gap:11px;margin-bottom:7px}
+.track .icon{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-family:var(--font-m);font-size:.8rem;font-weight:700;flex-shrink:0}
+.track.eng .icon{background:rgba(108,140,255,.14);color:var(--accent)}
+.track.ops .icon{background:rgba(94,233,192,.13);color:var(--accent-2)}
+.track h3{font-size:1.14rem}
+.track .kicker{font-size:.82rem;color:var(--dim);margin-bottom:19px}
+.track ul{list-style:none;display:grid;gap:12px}
+.track li{font-size:.89rem;color:var(--muted);padding-left:20px;position:relative;line-height:1.55}
+.track li b{color:var(--text);font-weight:600}
+.track li i{font-style:normal;color:var(--dim);padding:0 2px}
+.track.eng li::before{content:"\25B8";position:absolute;left:0;color:var(--accent);opacity:.85}
+.track.ops li::before{content:"\25B8";position:absolute;left:0;color:var(--accent-2);opacity:.85}
+.seam{width:76px;display:grid;place-items:center;position:relative;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:linear-gradient(180deg,rgba(108,140,255,.08),rgba(94,233,192,.07))}
+.seam-label{font-family:var(--font-m);font-size:.68rem;font-weight:500;letter-spacing:.14em;writing-mode:vertical-rl;text-orientation:mixed;color:var(--text);text-transform:uppercase}
+@media(max-width:840px){
+  .tracks{grid-template-columns:1fr}
+  .track:first-child{border-radius:14px 14px 0 0;border-right:1px solid var(--border);border-bottom:none}
+  .track:last-child{border-radius:0 0 14px 14px;border-left:1px solid var(--border);border-top:none}
+  .seam{width:auto;height:50px;border-left:1px solid var(--border);border-right:1px solid var(--border)}
+  .seam-label{writing-mode:horizontal-tb}
+}
+.overlap{margin-top:18px;background:var(--surface);border:1px solid var(--border);border-left:2px solid var(--accent);border-radius:11px;padding:22px 26px}
+.overlap p{font-size:.94rem;color:var(--muted);max-width:76ch}
+.overlap p b{color:var(--text)}
+
+/* capability explorer */
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.filt{font-family:var(--font-m);font-size:.765rem;font-weight:400;color:var(--muted);background:var(--surface);border:1px solid var(--border);padding:7px 14px;border-radius:8px;cursor:pointer;transition:all .18s}
+.filt:hover{color:var(--text);border-color:var(--border-2)}
+.filt.on{background:var(--accent);border-color:var(--accent);color:#070910;font-weight:600}
+.filt.biz.on{background:var(--accent-2);border-color:var(--accent-2);color:#04120D}
+.fsep{width:1px;background:var(--border);margin:4px 6px}
+.skills{display:flex;flex-wrap:wrap;gap:7px;min-height:200px}
+.sk{font-family:var(--font-m);font-size:.775rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);padding:6px 12px;border-radius:7px;transition:border-color .2s,color .2s,transform .2s}
+.sk:hover{color:var(--text);border-color:var(--border-2);transform:translateY(-1px)}
+.sk.hide{display:none}
+.sk[data-t="tech"]{border-left:2px solid rgba(108,140,255,.6)}
+.sk[data-t="biz"]{border-left:2px solid rgba(94,233,192,.55)}
+.legend{display:flex;gap:20px;margin-top:22px;font-family:var(--font-m);font-size:.74rem;color:var(--dim);flex-wrap:wrap}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px;vertical-align:middle}
+
+/* work cards with cursor spotlight */
+.work{display:flex;flex-direction:column;gap:18px}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:32px;
+  transition:border-color .25s,background .25s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%), rgba(108,140,255,.09), transparent 62%);
+}
+.card:hover::before{opacity:1}
+.card::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:opacity .35s}
+.card:hover{border-color:var(--border-2);background:var(--surface-2)}
+.card:hover::after{opacity:.6}
+.card > *{position:relative;z-index:1}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:9px}
+.card h3{font-size:1.34rem}
+.card h3 a:hover{color:var(--accent)}
+.kind{font-family:var(--font-m);font-size:.7rem;color:var(--muted);border:1px solid var(--border);padding:4px 11px;border-radius:99px;white-space:nowrap}
+.kind.priv{color:var(--accent-2);border-color:rgba(94,233,192,.32)}
+.kind.open{color:var(--accent);border-color:rgba(108,140,255,.34)}
+.card .one{color:var(--accent);font-size:.92rem;font-weight:500;margin-bottom:15px}
+.card p{color:var(--muted);font-size:.93rem;max-width:74ch}
+.bullets{list-style:none;margin:16px 0 0;display:grid;gap:9px}
+.bullets li{font-size:.89rem;color:var(--dim);padding-left:20px;position:relative}
+.bullets li b{color:var(--muted)}
+.bullets li i{font-style:normal;color:var(--accent);opacity:.7;padding:0 3px}
+.bullets li::before{content:"\25B8";position:absolute;left:0;color:var(--accent);opacity:.75}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:21px}
+.chip{font-size:.735rem;font-family:var(--font-m);font-weight:400;color:var(--muted);background:rgba(255,255,255,.025);border:1px solid var(--border);padding:5px 10px;border-radius:6px}
+.links{display:flex;gap:18px;margin-top:20px}
+.links a{font-family:var(--font-m);font-size:.82rem;color:var(--accent);font-weight:500}
+.links a:hover{text-decoration:underline;text-underline-offset:3px}
+
+.more-h{font-family:var(--font-m);font-size:.75rem;color:var(--muted);letter-spacing:.05em;margin:44px 0 18px}
+.more-h i{color:var(--dim);font-style:normal}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:14px}
+.m{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color .25s,transform .25s,background .25s}
+.m:hover{border-color:var(--border-2);transform:translateY(-2px);background:var(--surface-2)}
+.m .mk{font-family:var(--font-m);font-size:.68rem;color:var(--accent-2);letter-spacing:.02em;display:block;margin-bottom:9px}
+.m h4{font-size:1rem;margin-bottom:6px}
+.m p{font-size:.845rem;color:var(--dim);line-height:1.55}
+.m .ms{font-family:var(--font-m);font-size:.715rem;color:var(--muted);margin-top:12px;line-height:1.55}
+
+/* timeline */
+.tl{position:relative;padding-left:29px}
+.tl::before{content:"";position:absolute;left:5px;top:7px;bottom:7px;width:1px;background:linear-gradient(180deg,var(--accent),var(--border) 30%,var(--border))}
+.tl-item{position:relative;padding-bottom:36px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-28px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--border)}
+.tl-item.now::before{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.tl-item .when{font-family:var(--font-m);font-size:.745rem;color:var(--dim);letter-spacing:.02em}
+.tl-item .when i{color:var(--accent);font-style:normal;padding:0 4px}
+.tl-item h4{font-size:1.04rem;margin:6px 0 3px}
+.tl-item .where{font-size:.87rem;color:var(--accent);margin-bottom:8px}
+.tl-item p{font-size:.89rem;color:var(--muted);max-width:66ch}
+
+/* credentials */
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(276px,1fr));gap:16px}
+.cred{background:var(--surface);border:1px solid var(--border);border-radius:13px;padding:25px;transition:border-color .25s,background .25s}
+.cred:hover{border-color:var(--border-2);background:var(--surface-2)}
+.cred h4{font-size:1rem;margin-bottom:4px}
+.cred .meta{font-family:var(--font-m);font-size:.75rem;color:var(--accent);margin-bottom:13px}
+.cred ul{list-style:none;display:grid;gap:8px;margin-top:4px}
+.cred ul li{font-size:.85rem;color:var(--muted);padding-left:18px;position:relative}
+.cred ul li::before{content:"\25B8";position:absolute;left:0;color:var(--accent);opacity:.55;font-size:.8em}
+
+/* contact */
+.contact{text-align:center;padding:92px 0 80px}
+.contact h2{font-size:clamp(1.9rem,4.6vw,3rem);margin-bottom:17px}
+.contact > .wrap > p{color:var(--muted);max-width:48ch;margin:0 auto 32px}
+.contact .btns{justify-content:center}
+.locline{margin:30px auto 0!important;font-family:var(--font-m);font-size:.775rem;color:var(--dim)}
+footer{border-top:1px solid var(--border);padding:28px 0;position:relative;z-index:2}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--font-m);font-size:.765rem;color:var(--dim)}
+.foot a:hover{color:var(--text)}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+
+/* command palette */
+.cmdk-ov{position:fixed;inset:0;z-index:200;background:rgba(4,5,8,.7);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);display:none;align-items:flex-start;justify-content:center;padding:13vh 20px 20px}
+.cmdk-ov.open{display:flex}
+.cmdk{width:min(580px,100%);background:#12141A;border:1px solid var(--border-2);border-radius:14px;overflow:hidden;box-shadow:0 28px 80px rgba(0,0,0,.65)}
+.cmdk-in{display:flex;align-items:center;gap:11px;padding:0 18px;border-bottom:1px solid var(--border)}
+.cmdk-in span{font-family:var(--font-m);color:var(--accent);font-size:.9rem}
+.cmdk-in input{flex:1;background:transparent;border:0;padding:17px 0;color:var(--text);font-family:var(--font-b);font-size:.97rem;outline:none}
+.cmdk-in input::placeholder{color:var(--dim)}
+.cmdk-list{max-height:min(46vh,350px);overflow-y:auto;padding:8px}
+.cmdk-list::-webkit-scrollbar{width:8px}
+.cmdk-list::-webkit-scrollbar-thumb{background:var(--border-2);border-radius:8px}
+.ci{display:flex;align-items:center;gap:12px;padding:10px 13px;border-radius:9px;cursor:pointer;font-size:.895rem;color:var(--muted)}
+.ci.sel{background:var(--accent-soft);color:var(--text)}
+.ci .ic{font-family:var(--font-m);font-size:.72rem;color:var(--accent);width:20px;flex-shrink:0}
+.ci .tail{margin-left:auto;font-family:var(--font-m);font-size:.68rem;color:var(--dim)}
+.cmdk-empty{padding:22px 16px;text-align:center;color:var(--dim);font-size:.87rem}
+.cmdk-foot{border-top:1px solid var(--border);padding:9px 16px;font-family:var(--font-m);font-size:.68rem;color:var(--dim);display:flex;gap:15px;flex-wrap:wrap}
+.cmdk-foot kbd{background:rgba(255,255,255,.06);border:1px solid var(--border-2);border-radius:3px;padding:1px 5px}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--surface-2);border:1px solid var(--border-2);color:var(--text);font-family:var(--font-m);font-size:.8rem;padding:10px 18px;border-radius:9px;z-index:300;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  .grain{display:none}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  header{padding:66px 0 60px}
+  section{padding:60px 0}
+  .card,.track{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="progress" id="prog"></div>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand">mubashir<span>.</span></a>
+    <div class="nav-links">
+      <a href="#tracks">two_tracks</a>
+      <a href="#capabilities">capabilities</a>
+      <a href="#work">work</a>
+      <a href="#path">experience</a>
+    </div>
+    <button class="kbtn" id="openCmd" aria-label="Open command menu">
+      <span>Jump to</span><kbd id="khint">Ctrl K</kbd>
+    </button>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span> Available for senior roles and collaborations</div>
+    <h1>Mubashir Hussain</h1>
+    <div class="rotator" aria-hidden="true">
+      <span class="pre">role:</span><span class="word" id="rot">General Manager</span><span class="caret"></span>
+    </div>
+    <p class="sr">General Manager, AI engineer, product manager, full-stack developer, program director, and founder.</p>
+    <p class="lede">I <em>run the business</em> and I <em>write the code</em>. Most people do one.</p>
+    <p class="sub">Software engineer from NUST. Four years a Captain in the Pakistan Army, commanding 350+ personnel. Now General Manager at Glosix Systems and Product Manager at Karzansoft in Dubai, while shipping enterprise ERPs, microservices platforms, multi-agent AI systems and mobile apps. Most of that work is private, so the summaries below say what it does, not what is in it.</p>
+    <div class="btns">
+      <a href="#work" class="btn btn-p">See the work</a>
+      <a href="https://www.linkedin.com/in/mubashir-hussain-a222bb271/" target="_blank" rel="noopener" class="btn btn-s">LinkedIn</a>
+      <a href="https://github.com/Mike12alpha" target="_blank" rel="noopener" class="btn btn-s">GitHub</a>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat"><b data-count="18" data-suffix="+">18+</b><span>Systems shipped</span></div>
+      <div class="stat"><b data-count="350" data-suffix="+">350+</b><span>Personnel commanded</span></div>
+      <div class="stat"><b data-count="4" data-suffix="">4</b><span>Departments led</span></div>
+      <div class="stat"><b data-count="17" data-suffix="+">17+</b><span>Certifications</span></div>
+      <div class="stat"><b data-count="0" data-suffix="">0</b><span>Security breaches, 2yr tenure</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="now">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">01 <i>/</i> RIGHT NOW</span>
+      <h2>Three seats at once</h2>
+      <p>Concurrent leadership across Pakistan and the UAE, plus engineering work that never actually stopped.</p>
+    </div>
+    <div class="roles">
+      <div class="role rv">
+        <span class="tag">since 2026.04</span>
+        <h3>General Manager</h3>
+        <div class="org">Glosix Systems, Lahore</div>
+        <p>All business functions: HR, business development, IT staff augmentation, delivery, QA/QC, admin. Full P&amp;L, 30+ people, reporting straight to the board.</p>
+      </div>
+      <div class="role rv">
+        <span class="tag">since 2024.06</span>
+        <h3>Product Manager</h3>
+        <div class="org">Karzansoft, Dubai (remote)</div>
+        <p>Property-management and real-estate SaaS for the UAE and GCC market. Ideation to live launch in under 12 months with distributed engineering, design and marketing teams.</p>
+      </div>
+      <div class="role rv">
+        <span class="tag">ongoing</span>
+        <h3>Founder &amp; builder</h3>
+        <div class="org">Independent</div>
+        <p>Eighteen-plus systems designed and built end to end: school and HR ERPs, a hospital platform, multi-agent AI pipelines, mobile apps, scrapers and marketing sites.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tracks">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">02 <i>/</i> TWO TRACKS, ONE PERSON</span>
+      <h2>Technical depth and business command</h2>
+      <p>Most candidates give you one of these columns. The reason I am useful is the seam between them. I can architect a system, build it, hire the team, and then own the P&amp;L it sits inside.</p>
+    </div>
+
+    <div class="tracks rv">
+      <div class="track eng">
+        <div class="th"><span class="icon">&lt;/&gt;</span><h3>Engineering &amp; product</h3></div>
+        <div class="kicker">B.E. Software Engineering, NUST, and still shipping</div>
+        <ul>
+          <li><b>AI &amp; agents</b> <i>&rarr;</i> multi-agent orchestration with LangGraph, RAG pipelines, vision and OCR, Claude / GPT / Gemini / Groq, agent trust and approval gates</li>
+          <li><b>Frontend</b> <i>&rarr;</i> Next.js, React 19, TypeScript, Tailwind, shadcn/Radix, Three.js, GSAP, data-dense dashboards</li>
+          <li><b>Backend</b> <i>&rarr;</i> Node/Express, FastAPI, event-driven services over Kafka, job queues, REST and OpenAPI contracts</li>
+          <li><b>Mobile</b> <i>&rarr;</i> React Native and Expo, offline-first sync, biometrics, push notifications, maps</li>
+          <li><b>Platform</b> <i>&rarr;</i> Docker, Kubernetes with autoscaling and disruption budgets, Prometheus, CI/CD, self-hosted deployment</li>
+          <li><b>Security</b> <i>&rarr;</i> JWT/JWKS, 2FA, RBAC, rate limiting, audit trails, plus 15+ network audits in uniform</li>
+        </ul>
+      </div>
+
+      <div class="seam"><span class="seam-label">The seam</span></div>
+
+      <div class="track ops">
+        <div class="th"><span class="icon">&#9670;</span><h3>Leadership &amp; operations</h3></div>
+        <div class="kicker">Army command, then four departments and a P&amp;L</div>
+        <ul>
+          <li><b>General management</b> <i>&rarr;</i> strategy, OKRs, governance, board reporting, budget and profit ownership</li>
+          <li><b>People &amp; HR</b> <i>&rarr;</i> technical recruitment, org design, performance systems, L&amp;D, compensation, 80+ staff across two firms</li>
+          <li><b>Program delivery</b> <i>&rarr;</i> Agile and Scrum at scale, risk and stakeholder management, 10+ concurrent projects</li>
+          <li><b>Product</b> <i>&rarr;</i> strategy, roadmapping, go-to-market, user research, a SaaS launched into a live GCC market</li>
+          <li><b>Growth</b> <i>&rarr;</i> B2B pipeline, enterprise client acquisition, partnerships, staff augmentation, digital marketing</li>
+          <li><b>Crisis command</b> <i>&rarr;</i> national COVID-19 response team, 2022 flood relief, decisions made at pace under real stakes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="overlap rv">
+      <p><b>Why the seam matters.</b> I built an HR ERP because I run HR, so I knew which screens mattered before writing one. I hire engineers because I have been one, which means I can read the code and tell a good candidate from a confident one. I set delivery dates I can defend, because I know what the build actually costs. And when I pitch an IT staff-augmentation client, I am not relaying a technical answer from someone else in the room.</p>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">03 <i>/</i> CAPABILITIES</span>
+      <h2>What I actually know</h2>
+      <p>Every technology here is one I have shipped something with. Filter by domain. Blue is technical, green is business and operations.</p>
+    </div>
+
+    <div class="filters rv" id="filters">
+      <button class="filt on" data-f="all">all</button>
+      <button class="filt" data-f="ai">ai_agents</button>
+      <button class="filt" data-f="front">frontend</button>
+      <button class="filt" data-f="back">backend</button>
+      <button class="filt" data-f="mobile">mobile</button>
+      <button class="filt" data-f="data">data</button>
+      <button class="filt" data-f="infra">devops</button>
+      <button class="filt" data-f="qa">testing</button>
+      <button class="filt" data-f="sec">security</button>
+      <span class="fsep"></span>
+      <button class="filt biz" data-f="lead">leadership</button>
+      <button class="filt biz" data-f="product">product</button>
+      <button class="filt biz" data-f="hr">people_hr</button>
+      <button class="filt biz" data-f="growth">growth</button>
+    </div>
+
+    <div class="skills rv" id="skills">
+      <span class="sk" data-t="tech" data-c="ai">Multi-agent orchestration</span>
+      <span class="sk" data-t="tech" data-c="ai">LangGraph</span>
+      <span class="sk" data-t="tech" data-c="ai">LangChain</span>
+      <span class="sk" data-t="tech" data-c="ai">Anthropic Claude SDK</span>
+      <span class="sk" data-t="tech" data-c="ai">OpenAI</span>
+      <span class="sk" data-t="tech" data-c="ai">Google Gemini</span>
+      <span class="sk" data-t="tech" data-c="ai">Groq</span>
+      <span class="sk" data-t="tech" data-c="ai">Hugging Face Transformers</span>
+      <span class="sk" data-t="tech" data-c="ai data">RAG pipelines</span>
+      <span class="sk" data-t="tech" data-c="ai data">ChromaDB / vector search</span>
+      <span class="sk" data-t="tech" data-c="ai">Prompt engineering</span>
+      <span class="sk" data-t="tech" data-c="ai">Agent checkpointing</span>
+      <span class="sk" data-t="tech" data-c="ai">Computer vision</span>
+      <span class="sk" data-t="tech" data-c="ai">Tesseract OCR</span>
+      <span class="sk" data-t="tech" data-c="ai">Document intelligence</span>
+
+      <span class="sk" data-t="tech" data-c="front back">TypeScript</span>
+      <span class="sk" data-t="tech" data-c="front back">JavaScript</span>
+      <span class="sk" data-t="tech" data-c="back ai">Python</span>
+      <span class="sk" data-t="tech" data-c="front back">Next.js 14-16</span>
+      <span class="sk" data-t="tech" data-c="front">React 19</span>
+      <span class="sk" data-t="tech" data-c="front">Tailwind CSS v4</span>
+      <span class="sk" data-t="tech" data-c="front">shadcn/ui</span>
+      <span class="sk" data-t="tech" data-c="front">Radix UI</span>
+      <span class="sk" data-t="tech" data-c="front">Base UI</span>
+      <span class="sk" data-t="tech" data-c="front">TanStack Query</span>
+      <span class="sk" data-t="tech" data-c="front">TanStack Table</span>
+      <span class="sk" data-t="tech" data-c="front">Zustand</span>
+      <span class="sk" data-t="tech" data-c="front">React Hook Form</span>
+      <span class="sk" data-t="tech" data-c="front back">Zod</span>
+      <span class="sk" data-t="tech" data-c="front">Recharts</span>
+      <span class="sk" data-t="tech" data-c="front">D3 &amp; org charts</span>
+      <span class="sk" data-t="tech" data-c="front">Framer Motion</span>
+      <span class="sk" data-t="tech" data-c="front">GSAP &amp; Lenis</span>
+      <span class="sk" data-t="tech" data-c="front">Three.js / React Three Fiber</span>
+      <span class="sk" data-t="tech" data-c="front">TipTap editor</span>
+      <span class="sk" data-t="tech" data-c="front">Vite</span>
+      <span class="sk" data-t="tech" data-c="front">i18n &amp; RTL layout</span>
+      <span class="sk" data-t="tech" data-c="front">Accessibility (WCAG)</span>
+
+      <span class="sk" data-t="tech" data-c="back">Node.js</span>
+      <span class="sk" data-t="tech" data-c="back">Express</span>
+      <span class="sk" data-t="tech" data-c="back">FastAPI</span>
+      <span class="sk" data-t="tech" data-c="back">Server Actions &amp; Route Handlers</span>
+      <span class="sk" data-t="tech" data-c="back">REST API design</span>
+      <span class="sk" data-t="tech" data-c="back">OpenAPI specs</span>
+      <span class="sk" data-t="tech" data-c="back">Microservices</span>
+      <span class="sk" data-t="tech" data-c="back">Modular monoliths</span>
+      <span class="sk" data-t="tech" data-c="back data">Apache Kafka</span>
+      <span class="sk" data-t="tech" data-c="back data">Avro event schemas</span>
+      <span class="sk" data-t="tech" data-c="back">BullMQ job queues</span>
+      <span class="sk" data-t="tech" data-c="back">Multi-tenant SaaS</span>
+      <span class="sk" data-t="tech" data-c="back">PDF &amp; Excel generation</span>
+      <span class="sk" data-t="tech" data-c="back">Transactional email</span>
+
+      <span class="sk" data-t="tech" data-c="mobile">React Native</span>
+      <span class="sk" data-t="tech" data-c="mobile">Expo &amp; expo-router</span>
+      <span class="sk" data-t="tech" data-c="mobile">Offline-first sync</span>
+      <span class="sk" data-t="tech" data-c="mobile">Push notifications</span>
+      <span class="sk" data-t="tech" data-c="mobile sec">Biometric auth</span>
+      <span class="sk" data-t="tech" data-c="mobile">Geolocation &amp; maps</span>
+      <span class="sk" data-t="tech" data-c="mobile">Reanimated</span>
+      <span class="sk" data-t="tech" data-c="mobile">App store delivery</span>
+
+      <span class="sk" data-t="tech" data-c="data">PostgreSQL</span>
+      <span class="sk" data-t="tech" data-c="data">Prisma ORM</span>
+      <span class="sk" data-t="tech" data-c="data">Drizzle ORM</span>
+      <span class="sk" data-t="tech" data-c="data">SQLAlchemy</span>
+      <span class="sk" data-t="tech" data-c="data">MongoDB / Mongoose</span>
+      <span class="sk" data-t="tech" data-c="data">Redis &amp; Upstash</span>
+      <span class="sk" data-t="tech" data-c="data">Elasticsearch</span>
+      <span class="sk" data-t="tech" data-c="data">Supabase</span>
+      <span class="sk" data-t="tech" data-c="data">SQLite</span>
+      <span class="sk" data-t="tech" data-c="data back">Schema design &amp; migrations</span>
+
+      <span class="sk" data-t="tech" data-c="infra">Docker &amp; Compose</span>
+      <span class="sk" data-t="tech" data-c="infra">Kubernetes</span>
+      <span class="sk" data-t="tech" data-c="infra">Autoscaling (HPA) &amp; PDBs</span>
+      <span class="sk" data-t="tech" data-c="infra">Prometheus monitoring</span>
+      <span class="sk" data-t="tech" data-c="infra">GitHub Actions CI/CD</span>
+      <span class="sk" data-t="tech" data-c="infra">Self-hosted deployment</span>
+      <span class="sk" data-t="tech" data-c="infra">AWS S3 / MinIO</span>
+      <span class="sk" data-t="tech" data-c="infra">Vercel &amp; Coolify</span>
+      <span class="sk" data-t="tech" data-c="infra">Monorepo tooling</span>
+
+      <span class="sk" data-t="tech" data-c="qa">Playwright E2E</span>
+      <span class="sk" data-t="tech" data-c="qa">Vitest</span>
+      <span class="sk" data-t="tech" data-c="qa">Jest &amp; Supertest</span>
+      <span class="sk" data-t="tech" data-c="qa">Testing Library</span>
+      <span class="sk" data-t="tech" data-c="qa">axe-core accessibility audits</span>
+      <span class="sk" data-t="tech" data-c="qa">Lighthouse CI</span>
+      <span class="sk" data-t="tech" data-c="qa">ESLint / Prettier / Husky</span>
+      <span class="sk" data-t="tech" data-c="qa product">QA strategy &amp; audit cycles</span>
+
+      <span class="sk" data-t="tech" data-c="sec">Auth.js / NextAuth v5</span>
+      <span class="sk" data-t="tech" data-c="sec">JWT &amp; JWKS</span>
+      <span class="sk" data-t="tech" data-c="sec">TOTP two-factor auth</span>
+      <span class="sk" data-t="tech" data-c="sec">RBAC &amp; approval workflows</span>
+      <span class="sk" data-t="tech" data-c="sec">bcrypt &amp; session security</span>
+      <span class="sk" data-t="tech" data-c="sec">Rate limiting &amp; Helmet</span>
+      <span class="sk" data-t="tech" data-c="sec">Audit logging</span>
+      <span class="sk" data-t="tech" data-c="sec">Cybersecurity audits</span>
+      <span class="sk" data-t="tech" data-c="sec">Network hardening</span>
+      <span class="sk" data-t="tech" data-c="sec infra">Web scraping &amp; automation</span>
+
+      <span class="sk" data-t="biz" data-c="lead">Strategic planning</span>
+      <span class="sk" data-t="biz" data-c="lead">P&amp;L management</span>
+      <span class="sk" data-t="biz" data-c="lead">OKR setting</span>
+      <span class="sk" data-t="biz" data-c="lead">Board reporting</span>
+      <span class="sk" data-t="biz" data-c="lead">Governance frameworks</span>
+      <span class="sk" data-t="biz" data-c="lead">Multi-department oversight</span>
+      <span class="sk" data-t="biz" data-c="lead">Crisis management</span>
+      <span class="sk" data-t="biz" data-c="lead">Budget management</span>
+      <span class="sk" data-t="biz" data-c="lead hr">Remote &amp; international teams</span>
+
+      <span class="sk" data-t="biz" data-c="product">Product strategy</span>
+      <span class="sk" data-t="biz" data-c="product">Go-to-market</span>
+      <span class="sk" data-t="biz" data-c="product">SaaS</span>
+      <span class="sk" data-t="biz" data-c="product">Roadmapping</span>
+      <span class="sk" data-t="biz" data-c="product">User research</span>
+      <span class="sk" data-t="biz" data-c="product">Agile &amp; Scrum</span>
+      <span class="sk" data-t="biz" data-c="product">JIRA / Trello / MS Project</span>
+      <span class="sk" data-t="biz" data-c="product">Risk management</span>
+      <span class="sk" data-t="biz" data-c="product">Stakeholder management</span>
+      <span class="sk" data-t="biz" data-c="product">Requirements &amp; specs</span>
+
+      <span class="sk" data-t="biz" data-c="hr">Talent acquisition</span>
+      <span class="sk" data-t="biz" data-c="hr">Technical recruitment</span>
+      <span class="sk" data-t="biz" data-c="hr">HR strategy</span>
+      <span class="sk" data-t="biz" data-c="hr">Organizational development</span>
+      <span class="sk" data-t="biz" data-c="hr">Performance management</span>
+      <span class="sk" data-t="biz" data-c="hr">Compensation &amp; benefits</span>
+      <span class="sk" data-t="biz" data-c="hr">Learning &amp; development</span>
+      <span class="sk" data-t="biz" data-c="hr">HRIS &amp; payroll systems</span>
+      <span class="sk" data-t="biz" data-c="hr">Employee relations</span>
+      <span class="sk" data-t="biz" data-c="hr">Workforce planning</span>
+
+      <span class="sk" data-t="biz" data-c="growth">B2B sales</span>
+      <span class="sk" data-t="biz" data-c="growth">Enterprise client acquisition</span>
+      <span class="sk" data-t="biz" data-c="growth">Pipeline management</span>
+      <span class="sk" data-t="biz" data-c="growth">Proposal writing</span>
+      <span class="sk" data-t="biz" data-c="growth">Account management</span>
+      <span class="sk" data-t="biz" data-c="growth">Partnerships</span>
+      <span class="sk" data-t="biz" data-c="growth">IT staff augmentation</span>
+      <span class="sk" data-t="biz" data-c="growth">Digital marketing &amp; SEO</span>
+      <span class="sk" data-t="biz" data-c="growth">Marketing automation</span>
+    </div>
+
+    <div class="legend rv">
+      <span><i style="background:#6C8CFF"></i>Technical</span>
+      <span><i style="background:#5EE9C0"></i>Business &amp; operations</span>
+      <span id="count"></span>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">04 <i>/</i> SELECTED WORK</span>
+      <h2>Systems I have built</h2>
+      <p>Eighteen-plus projects, most of them private client or company work. What follows describes what each system does and how it is built, not what is inside it.</p>
+    </div>
+
+    <div class="work">
+      <article class="card rv">
+        <div class="card-top">
+          <h3>HRMS Platform</h3>
+          <span class="kind priv">private / full ERP + mobile</span>
+        </div>
+        <div class="one">A complete HR and office-management ERP: web, mobile and API</div>
+        <p>The system I most wanted to exist, built by the person who runs the department. Three surfaces on one platform: a React web client, a React Native mobile app, and a Node/Prisma API.</p>
+        <ul class="bullets">
+          <li><b>HR module</b> <i>&rarr;</i> employee directory, payroll, attendance, leave, performance reviews, training, timesheets, workforce planning, KPIs, statutory config and loans</li>
+          <li><b>AI-assisted ATS</b> <i>&rarr;</i> job requisitions, bulk CV upload, résumé screening and parsing, a public careers page</li>
+          <li><b>Admin module</b> <i>&rarr;</i> asset register and lifecycle, inventory, procurement, bills, expenses, petty cash, travel, vendors, contracts</li>
+          <li><b>Cross-cutting</b> <i>&rarr;</i> GM dashboard, employee self-service, audit log, notifications, reporting, bulk import, global search</li>
+          <li><b>Mobile</b> <i>&rarr;</i> biometric login, push notifications, geolocation attendance, offline-capable query cache</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Next.js</span><span class="chip">React</span><span class="chip">React Native / Expo</span><span class="chip">TypeScript</span>
+          <span class="chip">Express</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">OpenAI</span>
+          <span class="chip">Tesseract OCR</span><span class="chip">pdf-lib</span><span class="chip">D3 org charts</span><span class="chip">TanStack Query</span>
+          <span class="chip">Zustand</span><span class="chip">Playwright</span><span class="chip">Vitest</span>
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3>Hospital Management System</h3>
+          <span class="kind priv">private / distributed platform</span>
+        </div>
+        <div class="one">Twelve clinical and business domains, plus four AI services</div>
+        <p>An enterprise healthcare platform covering patient records, scheduling, EHR, inpatient, lab, radiology, pharmacy, billing and compliance. It began as a 30+ container microservices topology (one process, one database and one Kafka topic set per domain) and I made the call to consolidate it into a modular monolith when that shape proved heavier than the problem deserved.</p>
+        <ul class="bullets">
+          <li><b>AI/ML services</b> <i>&rarr;</i> prescription safety checking, ambient clinical note-taking, revenue-cycle intelligence and analytics, each a FastAPI service with its own OpenAPI contract</li>
+          <li><b>Event backbone</b> <i>&rarr;</i> Kafka with Avro schemas and a dedicated integration bus between domains</li>
+          <li><b>Production infrastructure</b> <i>&rarr;</i> Kubernetes deployments with horizontal autoscaling and pod disruption budgets, Prometheus metrics, staged CI/CD</li>
+          <li><b>Security</b> <i>&rarr;</i> JWKS-verified tokens, TOTP two-factor, rate limiting, structured audit logging</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">TypeScript</span><span class="chip">Node / Express</span><span class="chip">Python / FastAPI</span><span class="chip">Kafka + Avro</span>
+          <span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">MongoDB</span><span class="chip">Elasticsearch</span>
+          <span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Prometheus</span><span class="chip">GitHub Actions</span>
+          <span class="chip">Jest</span><span class="chip">OpenAPI</span>
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3>School Management SaaS</h3>
+          <span class="kind priv">private / multi-tenant SaaS</span>
+        </div>
+        <div class="one">School management as a product, not a project</div>
+        <p>A multi-tenant school-management platform for small and medium schools, built as real SaaS with tenant isolation, background job processing, document storage and an AI agent layer. Shipped alongside a separate 3D marketing site.</p>
+        <ul class="bullets">
+          <li>Next.js 16 and React 19 on PostgreSQL via Prisma, with Auth.js v5 for authentication</li>
+          <li>Redis and BullMQ for queues and scheduled work, S3-compatible storage with MinIO for local development</li>
+          <li>LangGraph agent workflows and headless-browser automation for document generation</li>
+          <li>Marketing site with an interactive Three.js scene, procedural noise animation and a Postgres-backed CMS</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Prisma</span>
+          <span class="chip">PostgreSQL</span><span class="chip">Auth.js v5</span><span class="chip">Redis + BullMQ</span><span class="chip">LangGraph</span>
+          <span class="chip">AWS S3 / MinIO</span><span class="chip">Puppeteer</span><span class="chip">Three.js</span><span class="chip">Docker</span>
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3>Multi-Agent PM Copilot</h3>
+          <span class="kind priv">private / multi-agent AI</span>
+        </div>
+        <div class="one">A project-management copilot that knows what it is not allowed to do</div>
+        <p>An orchestrator plus five specialist agents (Planning, Document Intelligence, Risk Analysis, Meeting Assistant and Communication) sitting behind a <b>Trust Ledger</b> that enforces automation tiers at runtime. The interesting part is not the agents, it is the gate that decides which actions an agent may take unsupervised and which need a human.</p>
+        <ul class="bullets">
+          <li>Document intelligence over PDF and Word inputs, with local transformer models alongside hosted LLMs</li>
+          <li>Built directly on Next.js route handlers rather than a separate service, a deliberate simplification of the original blueprint</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">Claude SDK</span><span class="chip">Groq</span>
+          <span class="chip">Hugging Face Transformers</span><span class="chip">Drizzle ORM</span><span class="chip">PostgreSQL</span><span class="chip">pdf-parse / mammoth</span>
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3>Agentic Content Platform</h3>
+          <span class="kind priv">private / multi-agent AI</span>
+        </div>
+        <div class="one">A Kanban board where every column is an AI agent</div>
+        <p>Content automation with the workflow made literal: Research, Outline, Draft, Fact-Check, SEO, Publish. Each column is an agent and each transition is a human approval gate you configure per column. A LangGraph pipeline drives Claude for real work, a BullMQ worker runs it, and connectors push finished pieces to WordPress, Ghost, Webflow or Shopify.</p>
+        <div class="chips">
+          <span class="chip">Next.js</span><span class="chip">LangGraph + checkpointing</span><span class="chip">Claude SDK</span><span class="chip">Supabase</span>
+          <span class="chip">BullMQ</span><span class="chip">Upstash Redis</span><span class="chip">TipTap</span><span class="chip">CMS connectors</span>
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3><a href="https://github.com/Mike12alpha/zamindarai" target="_blank" rel="noopener">ZamindarAI</a></h3>
+          <span class="kind open">open source / hackathon build</span>
+        </div>
+        <div class="one">A digital guardian for Pakistani smallholder farmers</div>
+        <p>Built for the HEC Generative AI Hackathon, Cohort 3. Four specialised agents behind one interface, in English and in <b>proper Urdu script</b> with full right-to-left layout. Not Roman Urdu, which is what most tools settle for and what most farmers cannot comfortably read.</p>
+        <ul class="bullets">
+          <li><b>CropDoctor</b> <i>&rarr;</i> vision-based disease diagnosis from a photo of the crop</li>
+          <li><b>PriceOracle</b> <i>&rarr;</i> live mandi price scraping, so growers know what their harvest is actually worth</li>
+          <li><b>SoilAdvisor</b> <i>&rarr;</i> RAG over a soil and agronomy knowledge base</li>
+          <li><b>DealGuardian</b> <i>&rarr;</i> contract generation as PDF with QR verification</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Next.js 16</span><span class="chip">TypeScript</span><span class="chip">FastAPI</span><span class="chip">Gemini 1.5</span>
+          <span class="chip">ChromaDB</span><span class="chip">RAG</span><span class="chip">JWT + bcrypt</span><span class="chip">i18n / RTL</span>
+        </div>
+        <div class="links"><a href="https://github.com/Mike12alpha/zamindarai" target="_blank" rel="noopener">View source &rarr;</a></div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-top">
+          <h3>Lead Generation Suite</h3>
+          <span class="kind open">part open source / 4 systems</span>
+        </div>
+        <div class="one">Four tools for one problem I actually have: pipeline</div>
+        <p>I run IT staff augmentation, so I needed leads. Rather than buy a list, I built the machinery: three deployable Apify Actors and a Python agent swarm.</p>
+        <ul class="bullets">
+          <li><b>Universal Lead Generator</b> <i>&rarr;</i> describe your ICP in plain English, an LLM derives search terms, location and persona titles, then four sources run in parallel and every lead is scored 0-100</li>
+          <li><b>Agent swarm</b> <i>&rarr;</i> a Python implementation of 11 specialised agents (one orchestrator, ten workers) turning an ICP into CRM-ready, deduplicated, quality-audited leads</li>
+          <li><b>Maps and LinkedIn actors</b> <i>&rarr;</i> dedicated crawlers with proxy rotation and MongoDB persistence</li>
+          <li>Email guesses kept only when the domain has live MX records, a heuristic, and labelled as one</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Apify + Crawlee</span><span class="chip">Playwright</span><span class="chip">Python</span><span class="chip">Groq</span>
+          <span class="chip">MongoDB</span><span class="chip">Cheerio</span><span class="chip">proxy-chain</span><span class="chip">Docker</span>
+        </div>
+        <div class="links"><a href="https://github.com/Mike12alpha/uk-sme-tech-auditor" target="_blank" rel="noopener">View the open-source actor &rarr;</a></div>
+      </article>
+    </div>
+
+    <div class="more-h rv"><i>//</i> also designed and shipped</div>
+    <div class="mini">
+      <div class="m rv">
+        <span class="mk">private / full-stack</span>
+        <h4>Unit Property Management</h4>
+        <p>Asset visibility and accountability with a three-role approval workflow, barcode and QR scanning, and admin-issued PIN verification instead of SMS OTP. Self-hosted, no cloud dependency.</p>
+        <div class="ms">Next.js 16 · Prisma · PostgreSQL · Docker Compose</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / corporate web</span>
+        <h4>Corporate Web Platform</h4>
+        <p>Two production marketing sites for a technology group, with a headless CMS, 3D and scroll-driven motion, and automated accessibility and performance gates in CI.</p>
+        <div class="ms">Next.js · Sanity CMS · GSAP · Three.js · axe-core · Lighthouse CI</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / full-stack</span>
+        <h4>Staff Attendance System</h4>
+        <p>Attendance tracking for administrative staff with a Python API behind a React front end. A deliberately small, focused build.</p>
+        <div class="ms">FastAPI · SQLAlchemy · Next.js · React · Tailwind</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / analytics</span>
+        <h4>Financial Analysis Dashboard</h4>
+        <p>An internal reporting surface for company financials, with interactive charts, URL-synced filter state and a command palette.</p>
+        <div class="ms">Next.js · Recharts · nuqs · Base UI</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / consumer</span>
+        <h4>Media Toolkit</h4>
+        <p>An SEO-optimised media toolkit with a video downloader, URL shortener with custom aliases, QR codes and click analytics, containerised for self-hosting.</p>
+        <div class="ms">Next.js 14 · Docker · Coolify</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / web</span>
+        <h4>Consultancy Web Platform</h4>
+        <p>Concept and production sites for a software consultancy, built around scroll-driven motion and a strict performance budget.</p>
+        <div class="ms">Next.js · GSAP · Lenis · Resend</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">private / 3D web</span>
+        <h4>3D Portfolio Build</h4>
+        <p>An interactive WebGL portfolio delivered for a client, with real-time 3D scenes and post-processing, driven by a headless CMS.</p>
+        <div class="ms">React Three Fiber · Three.js · GSAP · Sanity</div>
+      </div>
+      <div class="m rv">
+        <span class="mk">internal / teaching</span>
+        <h4>Internship Curriculum</h4>
+        <p>A full-stack assessment project and teaching material written for the interns I onboard. The recruiting job and the engineering job in one artefact.</p>
+        <div class="ms">React · Express · MongoDB · JWT</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">05 <i>/</i> THE PATH</span>
+      <h2>How I got here</h2>
+      <p>Engineering degree, then military command, then business leadership. The order is why the mix works.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-item now rv">
+        <div class="when">2026.04 <i>&rarr;</i> PRESENT</div>
+        <h4>General Manager</h4>
+        <div class="where">Glosix Systems, Lahore, Pakistan</div>
+        <p>Company-wide strategy, OKRs and execution across four departments. Governance frameworks, performance KPIs, P&amp;L ownership, and growth in IT staffing and software consulting markets.</p>
+      </div>
+      <div class="tl-item now rv">
+        <div class="when">2024.06 <i>&rarr;</i> PRESENT</div>
+        <h4>Product Manager</h4>
+        <div class="where">Karzansoft, Dubai, UAE (remote)</div>
+        <p>End-to-end product development and go-to-market for a property and real-estate SaaS platform serving the UAE and wider GCC.</p>
+      </div>
+      <div class="tl-item now rv">
+        <div class="when">2023 <i>&rarr;</i> PRESENT</div>
+        <h4>HR &amp; Admin Manager, Business Development Manager</h4>
+        <div class="where">Glosix Systems, also HR Manager at Speed Auto Systems</div>
+        <p>Full-cycle hiring for 20+ roles with time-to-hire down 35%. Acquired 10+ enterprise clients at 95%+ retention. HR policy, payroll and performance systems for 30+ staff, and 50+ more at Speed Auto.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="when">2023.12 <i>&rarr;</i> 2024.10</div>
+        <h4>QA/QC Manager</h4>
+        <div class="where">Glosix Systems</div>
+        <p>Built the quality function from scratch across five concurrent delivery projects. 30+ audit cycles, roughly 25% reduction in post-release defects, eight engineers trained.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="when">2019.07 <i>&rarr;</i> 2023.07</div>
+        <h4>Captain: HR &amp; Operations, Communications, Cybersecurity</h4>
+        <div class="where">Pakistan Army</div>
+        <p>Commanded 350+ personnel. Ran multi-million rupee budgets and 10+ concurrent projects. Maintained Harris radios, SDRs, satcom terminals and UAV systems, and delivered divisional comms for 1,000+ personnel on exercise. Fifteen-plus cybersecurity audits across a 2,000-user network with zero reported breaches in two years. Selected for the NCOC national COVID-19 crisis team in 2020, one of very few junior officers chosen from a 350-strong command, and led flood relief operations in 2022.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="when">2015 <i>&rarr;</i> 2019</div>
+        <h4>B.E. Computer Software Engineering</h4>
+        <div class="where">National University of Sciences and Technology (NUST)</div>
+        <p>Pakistan's top-ranked engineering university. Software engineering, systems design, computer networks, database systems, cybersecurity, object-oriented programming.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">06 <i>/</i> CREDENTIALS</span>
+      <h2>Education &amp; certification</h2>
+      <p>Seventeen-plus certifications, grouped by what they are actually for.</p>
+    </div>
+    <div class="creds">
+      <div class="cred rv">
+        <h4>Formal education</h4>
+        <div class="meta">degree &amp; commission</div>
+        <ul>
+          <li>B.E. Computer Software Engineering, NUST Islamabad</li>
+          <li>Military Operational Art &amp; Science, Pakistan Military Academy Kakul</li>
+        </ul>
+      </div>
+      <div class="cred rv">
+        <h4>AI, product &amp; programme</h4>
+        <div class="meta">2025</div>
+        <ul>
+          <li>Generative AI Application Developer, Pakistan Engineering Council</li>
+          <li>AI Agent Developer Specialization, Coursera</li>
+          <li>Product Ideation, Design &amp; Management, Coursera</li>
+          <li>Google Project Management Professional Certificate</li>
+          <li>HEC Generative AI Hackathon, Cohort 3</li>
+        </ul>
+      </div>
+      <div class="cred rv">
+        <h4>Human resources</h4>
+        <div class="meta">2023 to 2025</div>
+        <ul>
+          <li>CHRP, Certified HR Professional, PIPD</li>
+          <li>CHRMP, Certified HR Management Professional</li>
+          <li>CIRP, Certified International Recruitment Professional</li>
+          <li>HRCI Human Resource Associate Specialization</li>
+          <li>HR for People Managers, University of Minnesota</li>
+        </ul>
+      </div>
+      <div class="cred rv">
+        <h4>Marketing, IT &amp; safety</h4>
+        <div class="meta">2023 to 2025</div>
+        <ul>
+          <li>Google Digital Marketing &amp; E-commerce Certificate</li>
+          <li>Google IT Support Professional Certificate</li>
+          <li>Marketing Automation &amp; Email Marketing Expert, Brevo</li>
+          <li>IOSH Managing Safely, HABC Level 3 Health &amp; Safety</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>Open to senior engineering, GM and program leadership roles, AI product collaborations, and IT staff augmentation partnerships.</p>
+    <div class="btns">
+      <a href="mailto:mike12alpha@gmail.com" class="btn btn-p">mike12alpha@gmail.com</a>
+      <a href="tel:+923494915301" class="btn btn-s">+92 349 4915301</a>
+      <a href="https://www.linkedin.com/in/mubashir-hussain-a222bb271/" target="_blank" rel="noopener" class="btn btn-s">LinkedIn</a>
+      <a href="https://github.com/Mike12alpha" target="_blank" rel="noopener" class="btn btn-s">GitHub</a>
+    </div>
+    <p class="locline">Based in Lahore, Pakistan · Working across Pakistan, UAE and remote</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> Mubashir Hussain · Lahore, Pakistan</span>
+    <span class="foot-links">
+      <a href="https://github.com/Mike12alpha" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mubashir-hussain-a222bb271/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:mike12alpha@gmail.com">Email</a>
+      <a href="tel:+923494915301">+92 349 4915301</a>
+    </span>
+  </div>
+</footer>
+
+<div class="cmdk-ov" id="cmdOv" role="dialog" aria-modal="true" aria-label="Command menu">
+  <div class="cmdk">
+    <div class="cmdk-in">
+      <span>&gt;</span>
+      <input id="cmdInput" type="text" placeholder="Jump to a section, or copy a contact detail" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="cmdk-list" id="cmdList"></div>
+    <div class="cmdk-foot">
+      <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> navigate</span>
+      <span><kbd>&crarr;</kbd> select</span>
+      <span><kbd>esc</kbd> close</span>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* --- scroll progress + nav border --- */
+  var nav = document.getElementById('nav'), prog = document.getElementById('prog');
+  function onScroll() {
+    nav.classList.toggle('scrolled', window.scrollY > 10);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* --- hero role scramble --- */
+  var roles = ['General Manager', 'AI Engineer', 'Product Manager', 'Full-stack Developer', 'Program Director', 'Founder'];
+  var glyphs = '!<>-_\\/[]{}=+*^?#01', rot = document.getElementById('rot'), ri = 0;
+  function scramble(el, next) {
+    var prev = el.textContent, len = Math.max(prev.length, next.length), frame = 0;
+    var queue = [];
+    for (var i = 0; i < len; i++) {
+      var start = Math.floor(Math.random() * 18), end = start + Math.floor(Math.random() * 18);
+      queue.push({ from: prev[i] || '', to: next[i] || '', start: start, end: end, ch: '' });
+    }
+    (function run() {
+      var out = '', done = 0;
+      for (var i = 0; i < queue.length; i++) {
+        var q = queue[i];
+        if (frame >= q.end) { done++; out += q.to; }
+        else if (frame >= q.start) {
+          if (!q.ch || Math.random() < 0.3) q.ch = glyphs[Math.floor(Math.random() * glyphs.length)];
+          out += q.ch;
+        } else out += q.from;
+      }
+      el.textContent = out;
+      if (done < queue.length) { frame++; requestAnimationFrame(run); }
+    })();
+  }
+  if (!reduce) {
+    setInterval(function () { ri = (ri + 1) % roles.length; scramble(rot, roles[ri]); }, 2900);
+  }
+
+  /* --- reveal --- */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(function (el, i) {
+    el.style.transitionDelay = (Math.min(i % 4, 3) * 65) + 'ms';
+    io.observe(el);
+  });
+
+  /* --- stat count-up --- */
+  var statBox = document.getElementById('stats'), counted = false;
+  var cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting || counted) return;
+      counted = true;
+      document.querySelectorAll('#stats b[data-count]').forEach(function (el) {
+        var target = +el.dataset.count, sfx = el.dataset.suffix || '';
+        if (reduce || target === 0) { el.textContent = target + sfx; return; }
+        var start = performance.now();
+        (function step(now) {
+          var p = Math.min((now - start) / 1100, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + sfx;
+          if (p < 1) requestAnimationFrame(step);
+        })(start);
+      });
+    });
+  }, { threshold: 0.4 });
+  if (statBox) cio.observe(statBox);
+
+  /* --- cursor spotlight on cards --- */
+  if (!reduce && matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.card').forEach(function (c) {
+      c.addEventListener('pointermove', function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+  }
+
+  /* --- capability filter --- */
+  var skills = [].slice.call(document.querySelectorAll('.sk'));
+  var countEl = document.getElementById('count');
+  function apply(f) {
+    var shown = 0;
+    skills.forEach(function (s) {
+      var match = f === 'all' || (' ' + s.dataset.c + ' ').indexOf(' ' + f + ' ') > -1;
+      s.classList.toggle('hide', !match);
+      if (match) shown++;
+    });
+    countEl.textContent = shown + ' / ' + skills.length + ' shown';
+  }
+  document.getElementById('filters').addEventListener('click', function (e) {
+    var b = e.target.closest('.filt');
+    if (!b) return;
+    document.querySelectorAll('.filt').forEach(function (x) { x.classList.remove('on'); });
+    b.classList.add('on');
+    apply(b.dataset.f);
+  });
+  apply('all');
+
+  /* --- nav scroll-spy --- */
+  var navLinks = [].slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var secs = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var i = secs.indexOf(e.target);
+      navLinks.forEach(function (a, j) { a.classList.toggle('active', i === j); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  secs.forEach(function (s) { if (s) spy.observe(s); });
+
+  /* --- toast --- */
+  var toast = document.getElementById('toast'), tt;
+  function say(msg) {
+    toast.textContent = msg; toast.classList.add('show');
+    clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 1900);
+  }
+  function copy(text, label) {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(function () { say(label + ' copied'); },
+        function () { say('Could not copy'); });
+    } else say('Clipboard unavailable');
+  }
+
+  /* --- command palette --- */
+  var CMDS = [
+    { ic: '01', label: 'Right now', tail: 'section', run: function () { go('#now'); } },
+    { ic: '02', label: 'Two tracks, one person', tail: 'section', run: function () { go('#tracks'); } },
+    { ic: '03', label: 'Capabilities', tail: 'section', run: function () { go('#capabilities'); } },
+    { ic: '04', label: 'Selected work', tail: 'section', run: function () { go('#work'); } },
+    { ic: '05', label: 'Experience', tail: 'section', run: function () { go('#path'); } },
+    { ic: '06', label: 'Credentials', tail: 'section', run: function () { go('#credentials'); } },
+    { ic: '07', label: 'Contact', tail: 'section', run: function () { go('#contact'); } },
+    { ic: '@', label: 'Email Mubashir', tail: 'mike12alpha@gmail.com', run: function () { location.href = 'mailto:mike12alpha@gmail.com'; } },
+    { ic: '#', label: 'Call Mubashir', tail: '+92 349 4915301', run: function () { location.href = 'tel:+923494915301'; } },
+    { ic: 'in', label: 'Open LinkedIn', tail: 'external', run: function () { window.open('https://www.linkedin.com/in/mubashir-hussain-a222bb271/', '_blank'); } },
+    { ic: 'gh', label: 'Open GitHub', tail: 'external', run: function () { window.open('https://github.com/Mike12alpha', '_blank'); } },
+    { ic: '⧉', label: 'Copy email address', tail: 'clipboard', run: function () { copy('mike12alpha@gmail.com', 'Email'); } },
+    { ic: '⧉', label: 'Copy phone number', tail: 'clipboard', run: function () { copy('+923494915301', 'Phone'); } },
+    { ic: '↑', label: 'Back to top', tail: 'scroll', run: function () { scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); } }
+  ];
+  function go(sel) {
+    var el = document.querySelector(sel);
+    if (el) el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  var ov = document.getElementById('cmdOv'), input = document.getElementById('cmdInput'),
+      list = document.getElementById('cmdList'), sel = 0, shown = [];
+
+  function render() {
+    var q = input.value.trim().toLowerCase();
+    shown = CMDS.filter(function (c) {
+      return !q || (c.label + ' ' + c.tail).toLowerCase().indexOf(q) > -1;
+    });
+    if (sel >= shown.length) sel = Math.max(0, shown.length - 1);
+    if (!shown.length) { list.innerHTML = '<div class="cmdk-empty">No matches</div>'; return; }
+    list.innerHTML = shown.map(function (c, i) {
+      return '<div class="ci' + (i === sel ? ' sel' : '') + '" data-i="' + i + '">' +
+        '<span class="ic">' + c.ic + '</span><span>' + c.label + '</span>' +
+        '<span class="tail">' + c.tail + '</span></div>';
+    }).join('');
+    var cur = list.querySelector('.ci.sel');
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  }
+  function openCmd() { ov.classList.add('open'); input.value = ''; sel = 0; render(); input.focus(); }
+  function closeCmd() { ov.classList.remove('open'); }
+  function exec(i) { var c = shown[i]; if (!c) return; closeCmd(); setTimeout(c.run, 60); }
+
+  document.getElementById('openCmd').addEventListener('click', openCmd);
+  input.addEventListener('input', function () { sel = 0; render(); });
+  list.addEventListener('click', function (e) {
+    var it = e.target.closest('.ci'); if (it) exec(+it.dataset.i);
+  });
+  ov.addEventListener('mousedown', function (e) { if (e.target === ov) closeCmd(); });
+
+  addEventListener('keydown', function (e) {
+    var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+    if ((mac ? e.metaKey : e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.classList.contains('open') ? closeCmd() : openCmd(); return; }
+    if (!ov.classList.contains('open')) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeCmd(); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(sel + 1, shown.length - 1); render(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(sel - 1, 0); render(); }
+    else if (e.key === 'Enter') { e.preventDefault(); exec(sel); }
+  });
+  if (/Mac|iPhone|iPad/.test(navigator.platform || '')) document.getElementById('khint').textContent = '⌘ K';
+})();
+</script>
+</body>
+</html>
