@@ -36,11 +36,18 @@ Everything lives in `index.html`, in document order:
 | `#now` | Three current roles |
 | `#tracks` | The two-column technical / leadership split |
 | `#capabilities` | Filterable skill list — add a `<span class="sk" data-t="tech\|biz" data-c="…">` |
-| `#work` | Project cards |
+| `#work` | The "one rule" callout on how AI ships safely, six in-depth project cards (`.card`), then every other project in grids (`.m`) grouped by kind |
 | `#path` | Experience timeline |
 | `#credentials` | Education and certifications |
 
 The rotating hero roles are the `roles` array at the top of the `<script>` block.
+
+### Content rules
+
+- Most of the work shown is private. Describe what a system does and how it is built, never what is inside it.
+- Never name a client or employer. Use a description instead ("a Lahore technology firm", "a Dubai PropTech SaaS").
+- Only list numbers that can be checked against the code (models, tests, routes).
+- Mark team builds as team builds.
 
 ## Custom domain
 
