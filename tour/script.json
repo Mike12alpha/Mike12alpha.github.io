@@ -1,88 +1,88 @@
 {
- "words": 348,
+ "words": 470,
  "stops": [
   {
    "n": 1,
    "path": "/",
    "title": "Welcome",
-   "text": "Welcome. This is the portfolio of Mubashir Hussain, General Manager and Lead AI Engineer at Glosix Group, and General Manager at Speed Auto Systems. I'm your guide. In about two minutes I'll show you the best of what is here. You can pause or skip at any time.",
+   "text": "Hello, and welcome. I'm the guide here, and for the next few minutes I'd like to introduce you to Mubashir Hussain. He is a software engineer who became an Army Captain, and then a General Manager. Today he runs operations at Glosix Group and leads its AI engineering. Stay with me, and I'll show you how those three lives fit together.",
    "audio": "/tour/01.mp3"
   },
   {
    "n": 2,
    "path": "/",
-   "title": "How a system works",
-   "text": "Start here. Every system in this portfolio is explained as a workflow. Choose any of these cases and its real steps appear, in this list and in the scene behind it.",
+   "title": "How he thinks",
+   "text": "Let's start with how he thinks. Mubashir doesn't describe a system by its features. He describes it by its flow. Watch. I'll pick one of his projects, and here are its real steps, lighting up one after another. Every piece of work on this site can be read this way.",
    "audio": "/tour/02.mp3"
   },
   {
    "n": 3,
    "path": "/",
    "title": "Selected work",
-   "text": "These 8 cases are written up in the most depth. They include AI Project Delivery Copilot, Financial Operating System and Multimodal Lost & Found. Each card opens the full case study.",
+   "text": "These 8 are the ones he has written up most fully. A delivery copilot where five specialist AI agents work under an approval ledger. A financial system where AI may only draft, and a person posts the entry. A lost and found service that can suggest a match, but never decides who owns an item. You'll notice the pattern: the machine helps, a person stays answerable.",
    "audio": "/tour/03.mp3"
   },
   {
    "n": 4,
    "path": "/work/",
-   "title": "The full catalogue",
-   "text": "Here is everything: 54 case studies. You can search by technology or sector, filter by area of work, and change the layout.",
+   "title": "Everything he has built",
+   "text": "And this is everything: 54 case studies. Let me search for something. There. You can do the same with any technology or sector.",
    "audio": "/tour/04.mp3"
   },
   {
    "n": 5,
    "path": "/work/?view=map",
    "title": "The map",
-   "text": "This is the same catalogue as a map. Every mark is one case study, grouped into 5 areas. The largest is Product & Sector Platforms, with 18. The larger marks are the cases written up in depth.",
+   "text": "Here is the same work as a map, in 5 areas. Product platforms are the largest group, followed by applied AI and enterprise systems. It's a wide range, and that is rather the point.",
    "audio": "/tour/05.mp3"
   },
   {
    "n": 6,
    "path": "/work/ai-project-delivery-copilot/",
    "title": "Inside a case study",
-   "text": "Every case study has the same shape. It opens with the problem, and states his contribution plainly, including where work was shared with a team.",
+   "text": "Let's open one. Every case begins with the problem in plain words, and then says exactly what Mubashir did himself. Where a team shared the work, it says so. He is careful about that.",
    "audio": "/tour/06.mp3"
   },
   {
    "n": 7,
    "path": "/work/ai-project-delivery-copilot/",
-   "title": "Architecture, layer by layer",
-   "text": "Further down, the architecture is taken apart layer by layer. Each technology name links to every other case that uses it.",
+   "title": "Layer by layer",
+   "text": "Further down, the design is taken apart layer by layer. I'll open one, and each technology links to every other project that uses it.",
    "audio": "/tour/07.mp3"
   },
   {
    "n": 8,
    "path": "/engineering/",
    "title": "Engineering",
-   "text": "On the engineering page you can take a real system apart yourself. Below it are 6 areas of practice, each linked to the case studies that show it.",
+   "text": "On the engineering page you can take a system apart yourself. Agentic workflows, retrieval, typed interfaces, access control, audit trails. These are the things he builds with, and the things he insists on.",
    "audio": "/tour/08.mp3"
   },
   {
    "n": 9,
    "path": "/leadership/",
    "title": "Leadership",
-   "text": "He also leads. This page covers general management, product and delivery, teams and talent, people operations, business development and military leadership, each with the work that relates to it.",
+   "text": "But he is not only an engineer. Mubashir served as a commissioned officer in the Pakistan Army, responsible for people, communications, IT and cybersecurity. That is where his view of accountability comes from, and he brings it to general management, hiring and business development today.",
    "audio": "/tour/09.mp3"
   },
   {
    "n": 10,
    "path": "/career/",
-   "title": "Career",
-   "text": "The career timeline puts 8 roles on one axis. Where bars overlap, he held management and engineering responsibilities at the same time. Choose any bar to read about that role.",
+   "title": "The whole path",
+   "text": "Here is the whole path on one line: a software engineering degree from NUST, four years in uniform, and then Glosix Group, where he moved from people operations to business development to General Manager. Where the bars overlap, he was managing and engineering at the same time.",
    "audio": "/tour/10.mp3"
   },
   {
    "n": 11,
    "path": "/credentials/",
    "title": "Credentials",
-   "text": "26 certifications are listed here with issuer and date. You can search them or filter by area.",
+   "text": "He keeps learning, too. These are his 26 certifications, each with its issuer and date.",
    "audio": "/tour/11.mp3"
   },
   {
    "n": 12,
    "path": "/contact/",
    "title": "Get in touch",
-   "text": "That is the tour. To start a conversation, use this form or the contact details above it. And I am always in the corner if you have a question.",
+   "text": "And that's Mubashir. If you'd like to talk about AI engineering, product architecture or leading a technology team, write to him here. I'll stay in the corner in case you have questions. Thank you for walking with me.",
    "audio": "/tour/12.mp3"
   }
  ]
