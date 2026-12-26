@@ -1,0 +1,89 @@
+{
+ "words": 348,
+ "stops": [
+  {
+   "n": 1,
+   "path": "/",
+   "title": "Welcome",
+   "text": "Welcome. This is the portfolio of Mubashir Hussain, General Manager and Lead AI Engineer at Glosix Group, and General Manager at Speed Auto Systems. I'm your guide. In about two minutes I'll show you the best of what is here. You can pause or skip at any time.",
+   "audio": "/tour/01.mp3"
+  },
+  {
+   "n": 2,
+   "path": "/",
+   "title": "How a system works",
+   "text": "Start here. Every system in this portfolio is explained as a workflow. Choose any of these cases and its real steps appear, in this list and in the scene behind it.",
+   "audio": "/tour/02.mp3"
+  },
+  {
+   "n": 3,
+   "path": "/",
+   "title": "Selected work",
+   "text": "These 8 cases are written up in the most depth. They include AI Project Delivery Copilot, Financial Operating System and Multimodal Lost & Found. Each card opens the full case study.",
+   "audio": "/tour/03.mp3"
+  },
+  {
+   "n": 4,
+   "path": "/work/",
+   "title": "The full catalogue",
+   "text": "Here is everything: 54 case studies. You can search by technology or sector, filter by area of work, and change the layout.",
+   "audio": "/tour/04.mp3"
+  },
+  {
+   "n": 5,
+   "path": "/work/?view=map",
+   "title": "The map",
+   "text": "This is the same catalogue as a map. Every mark is one case study, grouped into 5 areas. The largest is Product & Sector Platforms, with 18. The larger marks are the cases written up in depth.",
+   "audio": "/tour/05.mp3"
+  },
+  {
+   "n": 6,
+   "path": "/work/ai-project-delivery-copilot/",
+   "title": "Inside a case study",
+   "text": "Every case study has the same shape. It opens with the problem, and states his contribution plainly, including where work was shared with a team.",
+   "audio": "/tour/06.mp3"
+  },
+  {
+   "n": 7,
+   "path": "/work/ai-project-delivery-copilot/",
+   "title": "Architecture, layer by layer",
+   "text": "Further down, the architecture is taken apart layer by layer. Each technology name links to every other case that uses it.",
+   "audio": "/tour/07.mp3"
+  },
+  {
+   "n": 8,
+   "path": "/engineering/",
+   "title": "Engineering",
+   "text": "On the engineering page you can take a real system apart yourself. Below it are 6 areas of practice, each linked to the case studies that show it.",
+   "audio": "/tour/08.mp3"
+  },
+  {
+   "n": 9,
+   "path": "/leadership/",
+   "title": "Leadership",
+   "text": "He also leads. This page covers general management, product and delivery, teams and talent, people operations, business development and military leadership, each with the work that relates to it.",
+   "audio": "/tour/09.mp3"
+  },
+  {
+   "n": 10,
+   "path": "/career/",
+   "title": "Career",
+   "text": "The career timeline puts 8 roles on one axis. Where bars overlap, he held management and engineering responsibilities at the same time. Choose any bar to read about that role.",
+   "audio": "/tour/10.mp3"
+  },
+  {
+   "n": 11,
+   "path": "/credentials/",
+   "title": "Credentials",
+   "text": "26 certifications are listed here with issuer and date. You can search them or filter by area.",
+   "audio": "/tour/11.mp3"
+  },
+  {
+   "n": 12,
+   "path": "/contact/",
+   "title": "Get in touch",
+   "text": "That is the tour. To start a conversation, use this form or the contact details above it. And I am always in the corner if you have a question.",
+   "audio": "/tour/12.mp3"
+  }
+ ]
+}

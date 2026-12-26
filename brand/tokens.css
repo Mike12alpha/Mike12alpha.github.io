@@ -1,0 +1,14 @@
+/* Mike12alpha Alpha Core website brand tokens */
+:root {
+  --brand-charcoal: #0B1118;
+  --brand-surface: #121D28;
+  --brand-platinum: #F5F8FC;
+  --brand-ice: #9CE6F3;
+  --brand-border: #2C5467;
+  --brand-ink: #101820;
+  --brand-paper: #FFFFFF;
+  --brand-font: Manrope, Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+/* Logos are self-contained SVG files; no web font is needed for them. */
+.brand-logo { display: block; height: 48px; width: 48px; }
+@media (prefers-reduced-motion: reduce) { .brand-logo { transition: none; } }
