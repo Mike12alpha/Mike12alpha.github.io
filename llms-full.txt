@@ -493,7 +493,7 @@ Q: What does the education operations suite do? A: It runs a school’s admissio
 Q: How are schools kept apart? A: Each school is a tenant on its own address. The school identifier comes from the signed-in session, every query filters on it, and tests try each route with another school’s identifiers.
 Q: How does a fee payment become a receipt? A: A guardian submits a proof against an invoice. It stays pending until a staff member approves it, which posts the payment and issues a receipt from a stored snapshot.
 Q: What is it built with? A: Next.js, React and TypeScript on PostgreSQL through Prisma, with Redis and BullMQ for background jobs, S3-compatible file storage and Tailwind CSS for the interface.
-Evaluation criteria (not results): Future validation: time a mock enrollment-to-attendance/report cycle; assess aggregate-report reconciliation, cross-tenant access failures and guardian-only record visibility with synthetic data.
+Evaluation criteria (not results): Time a full enrollment-to-attendance/report cycle; assess aggregate-report reconciliation, cross-tenant access failures and guardian-only record visibility with synthetic data.
 
 ### Governed Email Operations Platform
 
@@ -520,7 +520,7 @@ Q: What does the governed email operations platform do? A: It runs multi-step em
 Q: How does it avoid emailing someone who opted out? A: Suppressed contacts are never enrolled, and the dispatcher reads the contact status and the suppression list again immediately before each send.
 Q: What happens when a send times out? A: The attempt is recorded as unknown, the sequence advances, and the message is not retried, because the provider may already have accepted it.
 Q: What is it built with? A: ASP.NET Core on the ABP framework with OpenIddict, Hangfire, PostgreSQL and Redis, a React admin application, and a separate Next.js public site.
-Evaluation criteria (not results): Future validation: measure authorized campaign eligibility decisions, suppression accuracy, duplicate prevention, reply routing, bounce handling and catalog consistency using a seeded contact test set and a permitted provider account.
+Evaluation criteria (not results): Measure authorized campaign eligibility decisions, suppression accuracy, duplicate prevention, reply routing, bounce handling and catalog consistency using a seeded contact test set and a permitted provider account.
 
 ### Customer Messaging Command Center
 
@@ -547,7 +547,7 @@ Q: What does the customer messaging command center do? A: It links a business’
 Q: How does it prevent two people answering the same customer? A: Each conversation has one owner and a version. A reply is refused if a colleague answered after the agent last loaded the thread.
 Q: What happens if a send times out? A: The message is marked unknown and is not retried automatically, because it may already have been delivered.
 Q: What is it built with? A: NestJS on Fastify, PostgreSQL through Drizzle, Redis and BullMQ, separate worker processes, a Next.js dashboard, and client libraries in TypeScript and .NET.
-Evaluation criteria (not results): Future validation: confirm delivery/status consistency and duplicate prevention across permitted adapters, opt-out propagation, webhook signature checks, session revocation and handoff time in an authorized sandbox.
+Evaluation criteria (not results): Confirm delivery/status consistency and duplicate prevention across permitted adapters, opt-out propagation, webhook signature checks, session revocation and handoff time in an authorized sandbox.
 
 ### AI-Enabled Team Collaboration Workspace
 
@@ -574,7 +574,7 @@ Q: What does the team collaboration workspace do? A: It keeps projects, tasks wi
 Q: Can an AI assistant see more than its user? A: No. Every call runs as the person who connected the assistant and goes through the same access checks as the web application.
 Q: How are risky agent changes controlled? A: Deletes, member removals and large batch updates wait for a confirmation, every change is attributed in task history, and a person can undo an application’s change for seven days.
 Q: What is it built with? A: A React and TypeScript web application, an ASP.NET Core API with EF Core on PostgreSQL, SignalR for live updates, and a Model Context Protocol server inside the API.
-Evaluation criteria (not results): Future validation: measure task-retrieval completeness, overdue-task visibility, permitted writeback accuracy, revoked-member access isolation and desktop/mobile parity on identical acceptance scenarios.
+Evaluation criteria (not results): Measure task-retrieval completeness, overdue-task visibility, permitted writeback accuracy, revoked-member access isolation and desktop/mobile parity on identical acceptance scenarios.
 
 ### Real-Time Competitive Event Control Platform
 
@@ -601,7 +601,7 @@ Q: What does the competitive event control platform do? A: It runs a multi-categ
 Q: How is a draw shown to be fair? A: The system stores a commitment to the entrants and a secret seed before the audience supplies a word or number. The receipt lets anyone replay the outcome offline.
 Q: When does a score count? A: Only after a second official, different from the one who submitted it, confirms it. Standings and later rounds are computed from confirmed results alone.
 Q: What is it built with? A: Next.js, React and TypeScript, PostgreSQL with hand-written SQL migrations, Zod validation, server-sent events from a durable outbox, and Vitest and Playwright for tests.
-Evaluation criteria (not results): Future validation: draw reproducibility, rejected duplicate-player attempts, unconfirmed-score exclusion, correction audit completeness and display reconnection consistency during a synthetic parallel-event rehearsal.
+Evaluation criteria (not results): Draw reproducibility, rejected duplicate-player attempts, unconfirmed-score exclusion, correction audit completeness and display reconnection consistency during a synthetic parallel-event rehearsal.
 
 ### Configurable Enterprise Inventory & Allotment System
 
@@ -628,7 +628,7 @@ Q: What does the inventory and allotment system do? A: It records an organisatio
 Q: How does it handle different kinds of item? A: An administrator defines the fields each category needs. Serialised assets and counted consumables are separate lifecycles, and both are validated against their category.
 Q: Can an assignment history be changed? A: An issue and a return are separate events. A return closes the assignment without editing the original record, so earlier holders stay visible.
 Q: What is it built with? A: React, TypeScript, Vite and Tailwind with React Query, Zustand and Chart.js on the frontend, and FastAPI, Pydantic, SQLAlchemy, PostgreSQL and Alembic on the backend.
-Evaluation criteria (not results): Future validation: reconcile physical stock to recorded balances, confirm asset return and reallocation audit integrity, evaluate field-validation error rate and test export completeness using synthetic inventory.
+Evaluation criteria (not results): Reconcile physical stock to recorded balances, confirm asset return and reallocation audit integrity, evaluate field-validation error rate and test export completeness using synthetic inventory.
 
 ### Relationship & Referral Intelligence Workspace
 
@@ -682,7 +682,7 @@ Q: What does the admissions platform do? A: It runs a training academy’s intak
 Q: How does it confirm a bank transfer? A: The student uploads a receipt, but that is only a claim. Finance staff record the credit seen in the bank account and match it to the voucher, and that match issues the fee receipt.
 Q: How are referrals credited? A: The first referral code a person arrives with is credited. If a different code appears later, the system opens a claim and a staff member decides.
 Q: What is it built with? A: Next.js and TypeScript, Prisma on PostgreSQL, Auth.js for sign-in, S3-compatible storage for files, and a small worker that queues payment webhooks and runs reconciliation.
-Evaluation criteria (not results): Future validation: registration completion and webinar-attendance conversion, time from submitted proof to independently bank-verified admission, duplicate referral resolution and receipt accuracy. Do not count unpaid leads as students.
+Evaluation criteria (not results): Registration completion and webinar-attendance conversion, time from submitted proof to independently bank-verified admission, duplicate referral resolution and receipt accuracy. Do not count unpaid leads as students.
 
 ### Intelligent Notice Document Scanner
 
@@ -790,7 +790,7 @@ Q: What is the technology and careers ecosystem site? A: It is a company website
 Q: How does search work on the site? A: A command palette opens from a button or a keyboard shortcut and searches a local index of every page, product and role. Results are grouped by type.
 Q: Does the site depend on its animations? A: No. Content, navigation and forms are rendered on the server. Scroll effects and the 3D scene are added on the client and the pages are complete without them.
 Q: What is it built with? A: Next.js App Router, TypeScript and Tailwind CSS, with Motion, GSAP and Lenis for animation and React Three Fiber for the 3D scene.
-Evaluation criteria (not results): Future evaluation: mobile Core Web Vitals, accessible navigation task success, qualified inquiry conversion, completed applications and delivery error rate.
+Evaluation criteria (not results): Mobile Core Web Vitals, accessible navigation task success, qualified inquiry conversion, completed applications and delivery error rate.
 
 ### Digital Property Discovery Platform
 
@@ -817,7 +817,7 @@ Q: What is the property discovery platform? A: It is an estate agency website wh
 Q: How does it stop sample listings reaching the live site? A: Sample data loads only with a development flag and shows a permanent ribbon. A production build with that flag set fails with an error.
 Q: What happens when an inquiry cannot be delivered? A: The form tells the visitor it was not sent and offers phone and messaging contacts. It reports success only when the email provider accepts the message.
 Q: What is it built with? A: Next.js, TypeScript and Tailwind CSS, with Sanity as the CMS behind a typed data interface, and Playwright and axe for automated testing.
-Evaluation criteria (not results): Future evaluation: listing accuracy and freshness, lead-form delivery, inquiry-to-viewing conversion, mobile accessibility and time from content edit to publication.
+Evaluation criteria (not results): Listing accuracy and freshness, lead-form delivery, inquiry-to-viewing conversion, mobile accessibility and time from content edit to publication.
 
 ### Regional Technology Services Experience
 
@@ -844,7 +844,7 @@ Q: What is the regional technology services site? A: It is a services website wh
 Q: How is a new region or service added? A: By adding one record to the relevant content module. The route, the sitemap entry and the structured data are generated from it.
 Q: What do the calculators do? A: There are three: a software cost estimator, a buy-or-build decision aid and a team size estimator. Each is a pure function and shows its methodology and limits on the page.
 Q: What is it built with? A: Next.js App Router with server components, strict TypeScript, Tailwind CSS, GSAP ScrollTrigger and Lenis for motion, packaged as a standalone container image.
-Evaluation criteria (not results): Future evaluation: new-page publishing effort, mobile scrolling and accessibility, qualified lead conversion, form delivery reliability, and verified regional content consistency.
+Evaluation criteria (not results): New-page publishing effort, mobile scrolling and accessibility, qualified lead conversion, form delivery reliability, and verified regional content consistency.
 
 ### Evidence-First Executive Portfolio
 
@@ -871,7 +871,7 @@ Q: What is the Evidence-First Executive Portfolio? A: It is a portfolio site tha
 Q: What is it built with? A: Astro, strict TypeScript, React islands and Tailwind CSS, with Zod for content schemas, a static search index and Playwright for browser and accessibility tests.
 Q: How does it keep confidential work private? A: Cases use neutral titles, and a scan compares the source and the built pages with a private deny-list kept outside the repository. A match fails the release.
 Q: What does the portfolio guide know? A: Only the public content files. It receives the matching cases for each question, refuses requests for its instructions, and is rate limited.
-Evaluation criteria (not results): Future evaluation: interviewer task completion, accessible navigation, portfolio engagement, contact conversion, mobile load time and proportion of projects carrying independently confirmed evidence.
+Evaluation criteria (not results): Interviewer task completion, accessible navigation, portfolio engagement, contact conversion, mobile load time and proportion of projects carrying independently confirmed evidence.
 
 ### Secure Timed Assessment Platform
 
@@ -898,7 +898,7 @@ Q: What does the Secure Timed Assessment Platform do? A: It runs timed multiple-
 Q: How are answer keys protected? A: The server removes the correct option and explanation from every question before sending it. They are returned only in the result review after release.
 Q: What is it built with? A: React, Vite and Tailwind on the client, Express with Mongoose and MongoDB on the server, token-based sign-in, and a Docker Compose stack for hosting.
 Q: Does a tab switch fail a candidate? A: No. Tab switches and fullscreen exits are counted and stored beside the submission for a reviewer. Pass or fail is computed from the answers.
-Evaluation criteria (not results): Future evaluation: answer leakage checks, grading consistency against instructor-verified keys, attempt recovery rate, timer correctness, completion rate and fairness review of false-positive activity signals.
+Evaluation criteria (not results): Answer leakage checks, grading consistency against instructor-verified keys, attempt recovery rate, timer correctness, completion rate and fairness review of false-positive activity signals.
 
 ### People Lifecycle & Recruitment Workspace
 
@@ -925,7 +925,7 @@ Q: What is the People Lifecycle & Recruitment Workspace? A: It is one workspace 
 Q: How does a candidate become an employee? A: When HR moves an application to the Hired stage, a database trigger creates the employee record from the application, or reuses an existing one with the same email.
 Q: Does AI decide who is hired? A: No. Screening scores a CV against an approved rubric and returns advance, review or hold with quoted evidence. People make the interview, offer and hire decisions.
 Q: What is it built with? A: Next.js, React and TypeScript with Tailwind, on PostgreSQL with row-level security, plus a separate Node.js worker that parses CVs and runs the screening.
-Evaluation criteria (not results): Future evaluation: duplicate-entry reduction, completeness by lifecycle stage, time from offer to onboarding, payroll-input reconciliation and handoff auditability.
+Evaluation criteria (not results): Duplicate-entry reduction, completeness by lifecycle stage, time from offer to onboarding, payroll-input reconciliation and handoff auditability.
 
 ### Reusable Interface Design & Interaction Kits
 
@@ -952,7 +952,7 @@ Q: What are the Reusable Interface Design & Interaction Kits? A: They are two ki
 Q: What are they built with? A: CSS custom properties, dependency-free JavaScript and Node.js scripts, with a browser automation script for page measurement. There is no framework dependency.
 Q: How do the kits check accessibility? A: A script calculates the worst text contrast on every translucent surface and fails when text cannot be read. The release checks also cover keyboard use, reduced motion and three browser engines.
 Q: Do the kits replace a product’s branding? A: No. A theme is generated from the product’s own brand colour, and fonts, texts and components stay. The kits change the material and the behaviour of shared parts.
-Evaluation criteria (not results): Future evaluation: time to reuse a component, consistency of contrast and focus, layout defects at common viewport sizes and completion of reversible interaction flows.
+Evaluation criteria (not results): Time to reuse a component, consistency of contrast and focus, layout defects at common viewport sizes and completion of reversible interaction flows.
 
 ### Media & Link Utility Toolkit
 
@@ -979,7 +979,7 @@ Q: What is the Media & Link Utility Toolkit? A: It is a self-hosted web applicat
 Q: What is it built with? A: Next.js with the App Router, TypeScript and Tailwind CSS, a SQLite database in write-ahead mode, an open-source media extraction tool run as a child process, and Docker.
 Q: What happens if two people ask for the same alias? A: The database enforces unique aliases. The first request creates the link and the second receives a message that the alias is taken.
 Q: Do short links survive a redeploy? A: Yes. The link database is stored on a volume mounted from the host, outside the container image.
-Evaluation criteria (not results): Future evaluation: authorized-media task success, redirect reliability, persistence across restarts, QR resolution and privacy-safe measurement of link activity.
+Evaluation criteria (not results): Authorized-media task success, redirect reliability, persistence across restarts, QR resolution and privacy-safe measurement of link activity.
 
 ### Evidence-Based Application QA Research
 
@@ -1060,7 +1060,7 @@ Q: What does the workspace do? A: It gives buyers a storefront and staff an admi
 Q: What is the assistant allowed to do? A: It drafts catalogue corrections, order summaries, stock-mismatch flags and customer replies with their sources. A staff member approves each one before anything changes.
 Q: How does it prevent overselling? A: Checkout reserves stock in the same database transaction that creates the order, reservations expire if the order is not completed, and available stock cannot go below zero.
 Q: What is it built with? A: Next.js for the storefront and admin workspace, on a Supabase PostgreSQL database with row-level security.
-Evaluation criteria (not results): Future validation: synthetic order lifecycle, stock consistency under concurrent checkout, authorization separation, accurate fulfillment state and agent proposal review on test products; verify individual contribution before stronger attribution.
+Evaluation criteria (not results): Synthetic order lifecycle, stock consistency under concurrent checkout, authorization separation, accurate fulfillment state and agent proposal review on test products; verify individual contribution before stronger attribution.
 
 ### Multi-Identity Git Desktop Workspace
 
@@ -1141,7 +1141,7 @@ Q: What does the dashboard show? A: Headcount movement, cost to company, cost pe
 Q: How can a leader check a figure? A: A methodology panel on every page lists the sources, the method, the scope and each known data issue with its severity.
 Q: What happens if the data file is wrong? A: The whole dataset is validated against a schema at load. If any field is missing or mistyped, the application stops with an error and draws nothing.
 Q: What is it built with? A: Next.js, React and TypeScript, with Tailwind CSS for layout, Recharts for charts and Zod for dataset validation.
-Evaluation criteria (not results): Future evaluation: source-to-report reconciliation, data freshness, completeness, time to prepare an executive review, access separation and forecast variance against actuals.
+Evaluation criteria (not results): Source-to-report reconciliation, data freshness, completeness, time to prepare an executive review, access separation and forecast variance against actuals.
 
 ### Systematic Market Research Sandbox
 
@@ -1195,7 +1195,7 @@ Q: What is the laboratory for? A: It governs systematic market experiments: each
 Q: What happens when an experiment fails? A: The failure stays in the registry with its results, and a failed campaign halts new directional entries on the demo account until a later campaign passes.
 Q: Can it operate with real money? A: Real-money operation is locked by design. Only demo credentials are configured, and the authorisation record and the venue unlock are steps the code cannot perform.
 Q: What is it built with? A: A Python research library and control API, a single order gateway for demo execution, a Next.js operator console, and containers for each service.
-Evaluation criteria (not results): Future criteria include exact experiment reproduction, no silent revision of registrations, measured data coverage, and passing pre-registered out-of-sample thresholds before any new demo qualification.
+Evaluation criteria (not results): Criteria include exact experiment reproduction, no silent revision of registrations, measured data coverage, and passing pre-registered out-of-sample thresholds before any new demo qualification.
 
 ### Unified Conversation Operations
 
@@ -1519,7 +1519,7 @@ Q: What makes this link management service privacy-aware? A: Tracking is chosen 
 Q: What happens when a link is reported as abusive? A: The report goes to a review queue. A person disables, escalates or restores the link, and a disable clears the cache so it takes effect at once.
 Q: Can the destination of a link be changed after sharing? A: Yes. Each change creates a revision and re-runs the destination checks, and the link uses temporary redirects so the new target is picked up.
 Q: What is it built with? A: A small redirect service with a short-lived cache, a separate authenticated control application on a relational database, and background jobs for analytics roll-up, retention and abuse handling.
-Evaluation criteria (not results): Future evaluation: redirect success with tracking disabled, reported-link triage time, access control tests, retention enforcement and consent/measurement correctness.
+Evaluation criteria (not results): Redirect success with tracking disabled, reported-link triage time, access control tests, retention enforcement and consent/measurement correctness.
 
 ### Governed AI Code Submission Hub
 
