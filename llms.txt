@@ -1,0 +1,95 @@
+# Mubashir Hussain
+
+> Mubashir Hussain (Mike12alpha) is General Manager and Lead AI Engineer at Glosix Group, based in Lahore, Pakistan. General Manager, software engineer and former Army Captain. He combines AI engineering, product architecture and business leadership to solve complex operational problems.
+
+This is his portfolio: https://mike12alpha.com/. Case studies use neutral names; client and product names are not published. Evaluation criteria on case pages describe how a system should be judged and are not measured results.
+
+## Pages
+
+- [Work](https://mike12alpha.com/work/): All case studies, searchable, with a map by area.
+- [Engineering](https://mike12alpha.com/engineering/): Areas of engineering practice, real workflows and architectures, and the technologies the cases name.
+- [Leadership](https://mike12alpha.com/leadership/): General management, delivery, people operations, business development and military leadership.
+- [Career](https://mike12alpha.com/career/): Roles and dates on one timeline, with what each role covered.
+- [Credentials](https://mike12alpha.com/credentials/): Education and professional certifications with issuer and date.
+- [Writing](https://mike12alpha.com/writing/): Short notes on accountable AI, architecture and evaluation, drawn from the cases.
+- [Contact](https://mike12alpha.com/contact/): How to reach him.
+- [CV](https://mike12alpha.com/cv/): Career, education, selected work, skills and certifications on one page.
+- [Full text for AI assistants](https://mike12alpha.com/llms-full.txt): every case study, the career and the credentials as plain text.
+
+## Selected case studies
+
+- [AI Project Delivery Copilot](https://mike12alpha.com/work/ai-project-delivery-copilot/): A multi-agent delivery workspace that turns project context into reviewable, accountable action.
+- [Financial Operating System](https://mike12alpha.com/work/financial-operating-system/): A permission-aware ledger bringing personal, family and small-business financial records into one coherent platform.
+- [Multimodal Lost & Found](https://mike12alpha.com/work/multimodal-lost-found/): Combining visual, semantic, geographic and time signals to identify potential matches without delegating ownership decisions to AI.
+- [AI Work & Code Orchestration](https://mike12alpha.com/work/ai-work-code-orchestration/): A continuity layer for keeping AI-assisted work understandable when tasks, sessions or tools change.
+- [Remote Talent Platform](https://mike12alpha.com/work/remote-talent-platform/): A connected hiring, freelance and workforce lifecycle platform designed around transparent evidence and fair review.
+- [Clinical Documentation Workspace](https://mike12alpha.com/work/clinical-documentation-workspace/): A web-first patient lifecycle and care coordination system with role-scoped records and reviewable clinical documentation.
+- [Enterprise HR Operations](https://mike12alpha.com/work/enterprise-hr-operations/): A modular people-operations system unifying attendance, leave, payroll, employee services and controlled document issuance.
+- [Internship Operations Portal](https://mike12alpha.com/work/internship-operations-portal/): A policy-aware workspace for onboarding, attendance, mentoring, evaluation and reporting throughout an internship programme.
+
+## Applied AI & Intelligent Systems
+
+- [Governed AI Search & Marketing Control Plane](https://mike12alpha.com/work/governed-ai-search-marketing-control-plane/): A human-directed platform for discover, decide, execute and measure cycles across search and AI visibility.
+- [Agentic Editorial Workflow Studio](https://mike12alpha.com/work/agentic-editorial-workflow-studio/): A durable, multi-agent editorial pipeline with explicit human review gates.
+- [Bilingual Agricultural Advisory Council](https://mike12alpha.com/work/bilingual-agricultural-advisory-council/): Localized AI assistance for smallholder farmers, bringing crop, market, soil and deal guidance into one interface.
+- [Intelligent Notice Document Scanner](https://mike12alpha.com/work/intelligent-notice-document-scanner/): Mobile OCR and structured extraction for administrative notice processing.
+- [Unified Conversation Operations](https://mike12alpha.com/work/unified-conversation-operations/): From fragmented customer conversations to governed resolution workflows
+- [AI Affiliate Publishing Studio](https://mike12alpha.com/work/ai-affiliate-publishing-studio/): A governed editorial and monetization workflow for affiliate content
+- [Governed AI Code Submission Hub](https://mike12alpha.com/work/governed-ai-code-submission-hub/): Contribution rights, agent workflows and private-source boundaries
+- [Opportunity Validation Studio](https://mike12alpha.com/work/opportunity-validation-studio/): AI and compliance tool research portfolio
+
+## Enterprise & Operating Systems
+
+- [AI-Assisted Hospital Operations Platform](https://mike12alpha.com/work/ai-assisted-hospital-operations-platform/): Unified hospital workflow coverage and a pragmatic modular architecture, with AI treated as decision support.
+- [AI-Enabled Team Collaboration Workspace](https://mike12alpha.com/work/ai-enabled-team-collaboration-workspace/): Projects, task dependencies, working context and controlled agent actions
+- [Configurable Enterprise Inventory & Allotment System](https://mike12alpha.com/work/configurable-enterprise-inventory-allotment-system/): Asset and consumable tracking with configurable records, assignment history and reporting
+- [Relationship & Referral Intelligence Workspace](https://mike12alpha.com/work/relationship-referral-intelligence-workspace/): From informal social reach to structured, trackable relationship workflows
+- [People Lifecycle & Recruitment Workspace](https://mike12alpha.com/work/people-lifecycle-recruitment-workspace/): Exploration of a connected employee journey from hiring through operations
+- [Executive Financial & Workforce Intelligence Dashboard](https://mike12alpha.com/work/executive-financial-workforce-intelligence-dashboard/): Unified planning views for finance and workforce decisions
+- [Bilingual Facility Operations](https://mike12alpha.com/work/bilingual-facility-operations/): Turning recurring office instructions into verifiable daily work
+- [Enterprise Workforce and Payroll Platform](https://mike12alpha.com/work/enterprise-workforce-and-payroll-platform/): Market-readiness planning for controlled employee and financial records
+- [Controlled Document Collaboration](https://mike12alpha.com/work/controlled-document-collaboration/): Privacy-aware document intake, sharing and lifecycle requirements
+
+## Product & Sector Platforms
+
+- [Multi-Tenant Education Operations Suite](https://mike12alpha.com/work/multi-tenant-education-operations-suite/): A connected administrative, academic and family-access experience for schools
+- [Governed Email Operations Platform](https://mike12alpha.com/work/governed-email-operations-platform/): Permission-aware outreach, personal inbox and campaign infrastructure in one workspace
+- [Customer Messaging Command Center](https://mike12alpha.com/work/customer-messaging-command-center/): Team inboxes, consent-aware customer messaging and a unified integration boundary
+- [Real-Time Competitive Event Control Platform](https://mike12alpha.com/work/real-time-competitive-event-control-platform/): Deterministic draws, dual-verified results and a synchronized multi-arena broadcast wall
+- [AI Skills Academy & Admissions Platform](https://mike12alpha.com/work/ai-skills-academy-admissions-platform/): A training-platform operating model from registration to verified admissions
+- [Digital Property Discovery Platform](https://mike12alpha.com/work/digital-property-discovery-platform/): CMS-led real estate browsing with trustworthy listing data and inquiry capture
+- [Secure Timed Assessment Platform](https://mike12alpha.com/work/secure-timed-assessment-platform/): Controlled candidate assessment, grading and result release
+- [AI-Assisted Commerce & Fulfilment Workspace](https://mike12alpha.com/work/ai-assisted-commerce-fulfilment-workspace/): Customer storefront and administrative commerce operations in a shared application
+- [Gulf Property and Mobility Product Strategy](https://mike12alpha.com/work/gulf-property-and-mobility-product-strategy/): Connecting service requests, vendors and enterprise operations
+- [Digital Invitation Publishing Platform](https://mike12alpha.com/work/digital-invitation-publishing-platform/): One domain, many personalized invitation experiences
+- [Performance Partnership Hub](https://mike12alpha.com/work/performance-partnership-hub/): Affiliate referral governance and commission administration
+- [Institutional Alliance Workspace](https://mike12alpha.com/work/institutional-alliance-workspace/): Corporate and education partner lifecycle design
+- [Connected Restaurant Commerce](https://mike12alpha.com/work/connected-restaurant-commerce/): App-free loyalty and resilient point-of-sale programme
+- [Video Event Intelligence](https://mike12alpha.com/work/video-event-intelligence/): Operator-friendly video event search with deployment-specific privacy planning
+- [Privacy-Aware Link Management](https://mike12alpha.com/work/privacy-aware-link-management/): Product and policy planning for redirect services and link analytics
+
+## Data, Developer & Assurance Tools
+
+- [Business Discovery & Enrichment Pipeline](https://mike12alpha.com/work/business-discovery-enrichment-pipeline/): A modular research workflow that separates candidate discovery from quality review and optional enrichment.
+- [Multi-Source Market Intelligence Engine](https://mike12alpha.com/work/multi-source-market-intelligence-engine/): From an ideal-customer description to an auditable, prioritized organization research dataset.
+- [Reusable Interface Design & Interaction Kits](https://mike12alpha.com/work/reusable-interface-design-interaction-kits/): Portable glass-inspired visuals and flow-oriented usability standards
+- [Media & Link Utility Toolkit](https://mike12alpha.com/work/media-link-utility-toolkit/): Self-hostable media handling and short-link management in one utility
+- [Evidence-Based Application QA Research](https://mike12alpha.com/work/evidence-based-application-qa-research/): A development workflow that verifies running software instead of trusting code diffs or polished screenshots.
+- [Browser-Based Business Data Export Utility](https://mike12alpha.com/work/browser-based-business-data-export-utility/): A lightweight browser extension for turning permitted directory observations into reviewable records.
+- [Multi-Identity Git Desktop Workspace](https://mike12alpha.com/work/multi-identity-git-desktop-workspace/): Keep repository operations tied to the intended developer identity
+- [Systematic Market Research Sandbox](https://mike12alpha.com/work/systematic-market-research-sandbox/): Paper-first quantitative engineering and operational controls
+- [Evidence-Gated Quantitative Laboratory](https://mike12alpha.com/work/evidence-gated-quantitative-laboratory/): Pre-registered strategy research with a separate qualification gate
+- [Controlled Media Operations Pipeline](https://mike12alpha.com/work/controlled-media-operations-pipeline/): Local-first preparation, review and upload orchestration
+
+## Digital Experience & Strategy
+
+- [Interactive Technology & Careers Ecosystem](https://mike12alpha.com/work/interactive-technology-careers-ecosystem/): Discovery-led corporate experience for services, products and talent
+- [Regional Technology Services Experience](https://mike12alpha.com/work/regional-technology-services-experience/): Content-rich product and service discovery with a reusable motion system
+- [Evidence-First Executive Portfolio](https://mike12alpha.com/work/evidence-first-executive-portfolio/): A unified showcase for leadership, engineering, skills and project proof
+- [Multi-Market Launch Readiness Framework](https://mike12alpha.com/work/multi-market-launch-readiness-framework/): Regional product compliance and commercial operations planning
+
+## Contact
+
+- Email: mubashir@glosix.com
+- LinkedIn: https://www.linkedin.com/in/mubashir-hussain-a222bb271/
+- GitHub: https://github.com/Mike12alpha
